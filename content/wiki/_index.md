@@ -15,7 +15,7 @@ tags:
 - reference
 ---
 
-OfficeConnect is a Microsoft Office add-in that pulls live data from Workday Adaptive Planning directly into Excel, Word, and PowerPoint. This section covers everything you need to get up and running, build reports, and manage the platform.
+OfficeConnect is a Microsoft Office add-in that pulls live data from Workday Adaptive Planning directly into Excel, Word, and PowerPoint. It now ships as two add-ins: the **Windows desktop add-in** (Excel, Word, PowerPoint) and **OfficeConnect Cross-Platform** (Excel on Mac, Windows, and Excel Online). This section covers everything you need to get up and running, build reports, and manage the platform.
 
 ## Installation & setup
 
@@ -24,7 +24,8 @@ OfficeConnect is a Microsoft Office add-in that pulls live data from Workday Ada
 - [System Requirements](/wiki/system-requirements/) — Hardware and software prerequisites before installing OfficeConnect
 - [Install (End User)](/wiki/install-end-user/) — Install OfficeConnect on your own machine without requiring IT involvement
 - [Install (IT Admin)](/wiki/install-admin/) — Deploy OfficeConnect to multiple users using per-machine installation and group policy or scripts
-- [Check Your Version](/wiki/check-version/) — How to check which version of OfficeConnect you have and update to the latest release
+- [Cross-Platform Add-In](/wiki/officeconnect-cross-platform/) — Deploy OfficeConnect on Mac, Windows, and Excel Online through Microsoft 365
+- [Check Your Version](/wiki/check-version/) — How to check which OfficeConnect build you have, the upgrade grace periods, and how to update
 
 ## Sub-sections
 
