@@ -4,7 +4,7 @@ url: "https://officeconnectpro.com/reference/glossary/"
 description: "Alphabetical reference for every Workday OfficeConnect term — elements, filters, contexts, write-back, tenants, and more.\n"
 tags: ["reference","fpna","system-admin"]
 date: "0001-01-01"
-lastmod: "2026-05-19"
+lastmod: "2026-12-29"
 ---
 
 
@@ -84,7 +84,7 @@ The vocabulary for Workday OfficeConnect overlaps with Workday Adaptive Planning
 
 ## P
 
-**Personal what-if scenario** — A 2026R1 feature letting end users create their own what-if versions without admin involvement. See [Personal what-if scenarios (2026R1)](/reference/whats-new/2026r1-personal-scenarios/).
+**Personal scenario** — An Adaptive Planning 2024R1 feature letting a user branch an accessible plan version into a private scenario, edit it, compare it to the base version, and merge changes back. Capped at 15 per user. See [Personal Scenarios](/reference/whats-new/personal-scenarios/).
 
 ## R
 
@@ -112,7 +112,7 @@ The vocabulary for Workday OfficeConnect overlaps with Workday Adaptive Planning
 
 **Version** — A snapshot or variant of plan data (e.g., *Working Forecast*, *Budget v3*, *Actuals*). Selected as an element in any report.
 
-**View By** — A 2026R1 ribbon command that opens a cell's underlying data in a separate sheet for ad-hoc manipulation. See [View By (2026R1)](/reference/whats-new/2026r1-view-by/).
+**View By** — An OfficeConnect for Financial Management command (since 2024R1) that opens the data behind a selected report cell as a new report in a separate worksheet, with the cell's remaining elements applied as filters. See [View By](/reference/whats-new/view-by/).
 
 ## W
 

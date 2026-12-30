@@ -21,7 +21,7 @@ Workday OfficeConnect is an Excel-based financial reporting tool that connects d
 - [Your First 30 Minutes with Workday OfficeConnect](https://officeconnectpro.com/wiki/first-30-minutes/index.md): Install, sign in, build your first report, and refresh it — a complete onboarding path from zero to a live Workday OfficeConnect report in half an hour.
 
 
-- [System Requirements](https://officeconnectpro.com/wiki/system-requirements/index.md): Hardware and software prerequisites before installing OfficeConnect.
+- [System Requirements](https://officeconnectpro.com/wiki/system-requirements/index.md): Hardware and software prerequisites before installing OfficeConnect — Windows 11 requirements for the desktop add-in, and the Microsoft 365 path for Mac and Excel Online.
 
 
 - [Install as an End User](https://officeconnectpro.com/wiki/install-end-user/index.md): Install OfficeConnect on your own machine without requiring IT involvement.
@@ -33,7 +33,10 @@ Workday OfficeConnect is an Excel-based financial reporting tool that connects d
 - [Install as an IT Admin](https://officeconnectpro.com/wiki/install-admin/index.md): Deploy OfficeConnect to multiple users using per-machine installation and group policy or scripts.
 
 
-- [Check & Update Your Version. ](https://officeconnectpro.com/wiki/check-version/index.md): How to check which version of OfficeConnect you have and update to the latest release.
+- [Check & Update Your Version](https://officeconnectpro.com/wiki/check-version/index.md): How to check which OfficeConnect build you have, how long before the old build is blocked at sign-in, and how to update on Windows, Mac, or Excel Online.
+
+
+- [OfficeConnect Cross-Platform (Mac, Windows, Excel Online)](https://officeconnectpro.com/wiki/officeconnect-cross-platform/index.md): Deploy and use OfficeConnect Cross-Platform — the Microsoft 365 add-in that runs Workday OfficeConnect reports on Mac, Windows, and Excel Online, including its limitations and how it differs from the Windows add-in.
 
 
 
@@ -196,7 +199,7 @@ Workday OfficeConnect is an Excel-based financial reporting tool that connects d
 - [Element Types Reference](https://officeconnectpro.com/reference/element-types/index.md): Every element type you can drag from the Workday OfficeConnect Reporting pane, what it represents, and where it lives in each data source.
 
 
-- [Workday OfficeConnect Version Compatibility Matrix](https://officeconnectpro.com/reference/version-compatibility/index.md): Which Workday OfficeConnect client versions work with which Workday Adaptive Planning releases — including the forced-upgrade grace periods.
+- [Workday OfficeConnect Version Compatibility Matrix](https://officeconnectpro.com/reference/version-compatibility/index.md): Which Workday OfficeConnect client builds work with which Adaptive Planning releases, the exact forced-upgrade windows, and which Excel platforms each client supports.
 
 
 
@@ -259,7 +262,7 @@ Workday OfficeConnect is an Excel-based financial reporting tool that connects d
 - [Workday OfficeConnect + think-cell: Resolving the Conflict](https://officeconnectpro.com/reference/troubleshoot/think-cell-conflict/index.md): Workday OfficeConnect and think-cell both use Excel COM subclassing and can interfere with each other — refresh failures, broken charts, Excel crashes. Here's the documented fix.
 
 
-- [Use OfficeConnect on Mac](https://officeconnectpro.com/reference/troubleshoot/officeconnect-on-mac/index.md): Install and use Workday OfficeConnect on a Mac with Excel for Mac — what works, what's different from Windows, and how to handle common Mac-specific issues.
+- [OfficeConnect on Mac](https://officeconnectpro.com/reference/troubleshoot/officeconnect-on-mac/index.md): How to run OfficeConnect on a Mac with OfficeConnect Cross-Platform — setup, what works, what doesn't, and how it differs from the Windows desktop add-in.
 
 
 - [Workday OfficeConnect on Mac: The VDI Workflow](https://officeconnectpro.com/reference/troubleshoot/mac-vdi-workflow/index.md): Mac users can run the full Windows OfficeConnect experience through a VDI like Azure Virtual Desktop, AWS WorkSpaces, or Parallels — here's the realistic decision guide and setup.
@@ -268,13 +271,16 @@ Workday OfficeConnect is an Excel-based financial reporting tool that connects d
 
 ### What's New
 
-- [What's New in Workday OfficeConnect 2026R1](https://officeconnectpro.com/reference/whats-new/2026r1/index.md): Workday OfficeConnect 2026R1 (released March 14, 2026) introduces View By in the ribbon, personal what-if scenarios for end users, and the latest forced-upgrade prompt at sign-in.
+- [What's New in Workday OfficeConnect 2026R2](https://officeconnectpro.com/reference/whats-new/2026r2/index.md): Workday OfficeConnect 2026R2 (client 2026.209.1020.5640, released September 18, 2026) is the cross-platform release — OfficeConnect now runs on Mac, Windows, and Excel Online through one add-in.
 
 
-- [View By — Open Cell Data in a New Sheet (2026R1)](https://officeconnectpro.com/reference/whats-new/2026r1-view-by/index.md): The 2026R1 View By ribbon command opens the data behind any Workday OfficeConnect cell in a separate worksheet so you can slice and filter without breaking your main report.
+- [What's New in Workday OfficeConnect 2026R1](https://officeconnectpro.com/reference/whats-new/2026r1/index.md): OfficeConnect 2026R1 — build 2026.103.0323.4653 released March 14, 2026, followed by a mid-cycle build on May 9, 2026. What the release means for your upgrade window, and where OfficeConnect release notes moved.
 
 
-- [Personal What-If Scenarios (2026R1)](https://officeconnectpro.com/reference/whats-new/2026r1-personal-scenarios/index.md): Workday OfficeConnect 2026R1 lets end users create personal what-if scenarios without involving an Adaptive Planning admin — scoped to the individual, branched from a parent version, and invisible to others.
+- [View By — Open Cell Data in a New Worksheet](https://officeconnectpro.com/reference/whats-new/view-by/index.md): View By turns a single report cell into a new OfficeConnect report in a separate worksheet — you pick the rows, columns, and hierarchy expansion, and OfficeConnect filters by the cell's remaining elements. Introduced in 2024R1 for OfficeConnect for Financial Management.
+
+
+- [Personal Scenarios (What-If) — Adaptive Planning](https://officeconnectpro.com/reference/whats-new/personal-scenarios/index.md): Workday's personal what-if scenarios — introduced in Adaptive Planning 2024R1 — let a user branch any accessible plan version into a private scenario, change the numbers, compare against the base version, and merge the changes back. Up to 15 scenarios per user.
 
 
 

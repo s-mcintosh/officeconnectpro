@@ -4,7 +4,19 @@ was closed: An unexpected error occurred on a send.
 &lt;/code&gt;&lt;/pre&gt;&lt;h2 id="common-causes-and-fixes"&gt;Common causes and fixes&lt;/h2&gt;
 &lt;h3 id="cause-1-network-or-proxy-blocking-the-update"&gt;Cause 1: Network or proxy blocking the update&lt;/h3&gt;
 &lt;p&gt;Your corporate network or proxy may be blocking the update download.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Fix:&lt;/strong&gt; Work with your IT team to allowlist the Workday update servers. Alternatively, download the latest installer manually from &lt;strong&gt;Product Downloads&lt;/strong&gt; in Workday and install it directly — bypassing the auto-update.&lt;/p&gt;</description></item><item><title>Check &amp; Update Your Version.</title><link>https://officeconnectpro.com/wiki/check-version/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/check-version/</guid><description>&lt;p&gt;Keeping OfficeConnect up to date is important — users on different versions may not be able to share workbooks. Check your version regularly and update with your team.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Fix:&lt;/strong&gt; Work with your IT team to allowlist the Workday update servers. Alternatively, download the latest installer manually from &lt;strong&gt;Product Downloads&lt;/strong&gt; in Workday and install it directly — bypassing the auto-update.&lt;/p&gt;</description></item><item><title>Check &amp; Update Your Version</title><link>https://officeconnectpro.com/wiki/check-version/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/check-version/</guid><description>&lt;p&gt;Keeping OfficeConnect up to date is important — &lt;strong&gt;a workbook saved with a newer build can&amp;rsquo;t be opened or
+changed by people on an older build&lt;/strong&gt;. Check your version regularly and update as a team.&lt;/p&gt;
+&lt;div class="oc-callout oc-callout--new" role="note" data-release="2026R2"&gt;
+ &lt;div class="oc-callout__icon" aria-hidden="true"&gt;
+ &lt;i class="fas fa-sparkles"&gt;&lt;/i&gt;
+ &lt;/div&gt;
+ &lt;div class="oc-callout__body"&gt;
+ &lt;strong class="oc-callout__label"&gt;New in 2026R2&lt;/strong&gt;
+ Current build: &lt;strong&gt;2026.209.1020.5640&lt;/strong&gt;, released &lt;strong&gt;September 18, 2026&lt;/strong&gt;. Workday also ships mid-cycle
+service releases, so check the version page rather than assuming two updates a year.
+ &lt;/div&gt;
+&lt;/div&gt;
+
 &lt;h2 id="check-your-current-version"&gt;Check your current version&lt;/h2&gt;
 &lt;div class="step-block"&gt;
  &lt;div class="step-number"&gt;1&lt;/div&gt;
@@ -26,61 +38,72 @@ was closed: An unexpected error occurred on a send.
  &lt;div class="step-number"&gt;3&lt;/div&gt;
  &lt;div class="step-content"&gt;
  &lt;strong&gt;Click About&lt;/strong&gt;
- The About dialog shows your current version number (e.g., &lt;code&gt;2026.104.3019.3004&lt;/code&gt;).
+ The About dialog shows your current version number (e.g., &lt;code&gt;2026.209.1020.5640&lt;/code&gt;).
  &lt;/div&gt;
 &lt;/div&gt;
 
 &lt;h2 id="understand-the-version-number"&gt;Understand the version number&lt;/h2&gt;
-&lt;p&gt;OfficeConnect version numbers follow the pattern &lt;code&gt;YYYY.release.weekday.build&lt;/code&gt;, where &lt;code&gt;weekday&lt;/code&gt; encodes the week and day of the build.&lt;/p&gt;</description></item><item><title>Upgrade</title><link>https://officeconnectpro.com/wiki/admin/upgrade/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/admin/upgrade/</guid><description>&lt;p&gt;Workday ships OfficeConnect on a roughly six-month release cadence with mandatory upgrades. These guides help you stay ahead of the prompt.&lt;/p&gt;
+&lt;p&gt;OfficeConnect version numbers look like &lt;code&gt;2026.209.1020.5640&lt;/code&gt;:&lt;/p&gt;</description></item><item><title>Upgrade</title><link>https://officeconnectpro.com/wiki/admin/upgrade/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/admin/upgrade/</guid><description>&lt;p&gt;Workday ships OfficeConnect on a roughly six-month release cadence with mandatory upgrades. These guides help you stay ahead of the prompt.&lt;/p&gt;
 &lt;h2 id="articles-in-this-section"&gt;Articles in this section&lt;/h2&gt;
-&lt;p&gt;&lt;em&gt;Articles for this section are being authored. Check back soon, or browse the &lt;a href="https://officeconnectpro.com/"&gt;main sections from the homepage&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;</description></item><item><title>Workday OfficeConnect Version Compatibility Matrix</title><link>https://officeconnectpro.com/reference/version-compatibility/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/reference/version-compatibility/</guid><description>&lt;p&gt;Workday ships OfficeConnect alongside Adaptive Planning releases on a roughly six-month cadence (R1 in spring, R2 in fall). Each release ships a new OfficeConnect client, and the older client is blocked at sign-in after a grace period.&lt;/p&gt;
-&lt;p&gt;This matrix tracks what&amp;rsquo;s compatible right now and what&amp;rsquo;s coming.&lt;/p&gt;
-&lt;div class="oc-callout oc-callout--new" role="note" data-release="2026R1"&gt;
+&lt;p&gt;&lt;em&gt;Articles for this section are being authored. Check back soon, or browse the &lt;a href="https://officeconnectpro.com/"&gt;main sections from the homepage&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;</description></item><item><title>Workday OfficeConnect Version Compatibility Matrix</title><link>https://officeconnectpro.com/reference/version-compatibility/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/reference/version-compatibility/</guid><description>&lt;p&gt;Workday releases OfficeConnect continuously rather than only at the two big Adaptive Planning releases —
+a major build each R1/R2 cycle, plus mid-cycle service releases. Each build prompts users to upgrade,
+and older builds are blocked at sign-in once their grace period expires.&lt;/p&gt;
+&lt;p&gt;This matrix tracks what&amp;rsquo;s compatible right now.&lt;/p&gt;
+&lt;div class="oc-callout oc-callout--new" role="note" data-release="2026R2"&gt;
  &lt;div class="oc-callout__icon" aria-hidden="true"&gt;
  &lt;i class="fas fa-sparkles"&gt;&lt;/i&gt;
  &lt;/div&gt;
  &lt;div class="oc-callout__body"&gt;
- &lt;strong class="oc-callout__label"&gt;New in 2026R1&lt;/strong&gt;
- Currently shipping: &lt;strong&gt;OfficeConnect 2026R1&lt;/strong&gt;, released March 14, 2026. See &lt;a href="https://officeconnectpro.com/reference/whats-new/2026r1/"&gt;What&amp;rsquo;s New in 2026R1&lt;/a&gt;.
+ &lt;strong class="oc-callout__label"&gt;New in 2026R2&lt;/strong&gt;
+ Currently shipping: &lt;strong&gt;OfficeConnect 2026.209.1020.5640&lt;/strong&gt;, released &lt;strong&gt;September 18, 2026&lt;/strong&gt;. This is the
+&lt;strong&gt;cross-platform&lt;/strong&gt; release — one add-in covering Mac, Windows, and Excel Online. See
+&lt;a href="https://officeconnectpro.com/reference/whats-new/2026r2/"&gt;What&amp;rsquo;s New in 2026R2&lt;/a&gt;.
  &lt;/div&gt;
 &lt;/div&gt;
 
-&lt;h2 id="current-support-matrix"&gt;Current support matrix&lt;/h2&gt;
+&lt;h2 id="current-client-builds"&gt;Current client builds&lt;/h2&gt;
 &lt;table&gt;
  &lt;thead&gt;
  &lt;tr&gt;
- &lt;th&gt;Workday Release&lt;/th&gt;
- &lt;th&gt;OfficeConnect client&lt;/th&gt;
- &lt;th&gt;Status&lt;/th&gt;
+ &lt;th&gt;Client build&lt;/th&gt;
+ &lt;th&gt;Release date&lt;/th&gt;
  &lt;th&gt;Notes&lt;/th&gt;
  &lt;/tr&gt;
  &lt;/thead&gt;
  &lt;tbody&gt;
  &lt;tr&gt;
- &lt;td&gt;&lt;strong&gt;2026R1&lt;/strong&gt;&lt;/td&gt;
+ &lt;td&gt;&lt;strong&gt;2026.209.1020.5640&lt;/strong&gt;&lt;/td&gt;
+ &lt;td&gt;9/18/2026&lt;/td&gt;
+ &lt;td&gt;Current. 2026R2 — OfficeConnect Cross-Platform ships for Mac and Excel Online&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td&gt;2026.104.3019.3004&lt;/td&gt;
+ &lt;td&gt;5/9/2026&lt;/td&gt;
+ &lt;td&gt;Mid-cycle service release&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td&gt;2026.103.0323.4653&lt;/td&gt;
+ &lt;td&gt;3/14/2026&lt;/td&gt;
  &lt;td&gt;2026R1&lt;/td&gt;
- &lt;td&gt;Current — fully supported&lt;/td&gt;
- &lt;td&gt;Released March 14, 2026. Adds View By and personal what-if scenarios.&lt;/td&gt;
  &lt;/tr&gt;
  &lt;tr&gt;
- &lt;td&gt;&lt;strong&gt;2025R2&lt;/strong&gt;&lt;/td&gt;
- &lt;td&gt;2025R2 or 2026R1&lt;/td&gt;
- &lt;td&gt;Supported with grace period&lt;/td&gt;
- &lt;td&gt;September 2025 release. End-of-life when 2026R2 ships (fall 2026).&lt;/td&gt;
+ &lt;td&gt;2025.209.1214.3837&lt;/td&gt;
+ &lt;td&gt;9/20/2025&lt;/td&gt;
+ &lt;td&gt;2025R2&lt;/td&gt;
  &lt;/tr&gt;
  &lt;tr&gt;
- &lt;td&gt;&lt;strong&gt;2025R1&lt;/strong&gt;&lt;/td&gt;
- &lt;td&gt;2025R1 or newer&lt;/td&gt;
- &lt;td&gt;Outside grace window — clients blocked at sign-in&lt;/td&gt;
- &lt;td&gt;Introduced write-back. Upgrade is mandatory.&lt;/td&gt;
+ &lt;td&gt;2025.102.1819.1857&lt;/td&gt;
+ &lt;td&gt;3/15/2025&lt;/td&gt;
+ &lt;td&gt;2025R1 — introduced write-back&lt;/td&gt;
  &lt;/tr&gt;
  &lt;tr&gt;
- &lt;td&gt;&lt;strong&gt;2024R2&lt;/strong&gt; and earlier&lt;/td&gt;
- &lt;td&gt;—&lt;/td&gt;
- &lt;td&gt;Unsupported&lt;/td&gt;
- &lt;td&gt;Client blocked at sign-in. Upgrade immediately.&lt;/td&gt;
+ &lt;td&gt;2024.209.1006.0116&lt;/td&gt;
+ &lt;td&gt;9/21/2024&lt;/td&gt;
+ &lt;td&gt;2024R2&lt;/td&gt;
  &lt;/tr&gt;
  &lt;/tbody&gt;
 &lt;/table&gt;
-&lt;h2 id="forced-upgrade-grace-periods"&gt;Forced-upgrade grace periods&lt;/h2&gt;
-&lt;p&gt;Each release has a grace period during which the prior client can still sign in. After the grace ends, the older client is blocked.&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;A new build becomes downloadable after midnight PT on the day &lt;em&gt;after&lt;/em&gt; its release date. The authoritative
+list is Workday&amp;rsquo;s &lt;a href="https://doc.workday.com/adaptive-planning/en-us/workday-adaptive-planning-documentation/officeconnect-reports/using-officeconnect/install-and-set-up-officeconnect/urq1636766637598.html"&gt;Reference: Current Version and Version History&lt;/a&gt; —
+Workday states on that page that the table may lag, and points to the Workday Community post
+&amp;ldquo;Check and Update Your Version of OfficeConnect&amp;rdquo; for the very latest.&lt;/p&gt;</description></item></channel></rss>

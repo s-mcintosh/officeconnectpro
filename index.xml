@@ -242,37 +242,32 @@ was closed: An unexpected error occurred on a send.
 &lt;p&gt;Your corporate network or proxy may be blocking the update download.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Fix:&lt;/strong&gt; Work with your IT team to allowlist the Workday update servers. Alternatively, download the latest installer manually from &lt;strong&gt;Product Downloads&lt;/strong&gt; in Workday and install it directly — bypassing the auto-update.&lt;/p&gt;</description></item><item><title>Build an Actuals Trend Report in OfficeConnect (Financials)</title><link>https://officeconnectpro.com/wiki/build-reports/financials/actuals-trend-report/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/build-reports/financials/actuals-trend-report/</guid><description>&lt;p&gt;Trending actuals across 12 months in Workday&amp;rsquo;s native report writer means configuring a matrix report, setting up time period prompts, managing column layouts, and wrestling with formatting. In OfficeConnect, the same report takes about five minutes.&lt;/p&gt;
 &lt;p&gt;This tutorial shows you how — and explains why the difference matters for accounting teams who need monthly trend data on demand.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;What you&amp;rsquo;ll build:&lt;/strong&gt; A 12-month actuals trend report showing GL account balances by period for a selected company, fully refreshable from Workday Financial Management.&lt;/p&gt;</description></item><item><title>System Requirements</title><link>https://officeconnectpro.com/wiki/system-requirements/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/system-requirements/</guid><description>&lt;p&gt;Verify your machine meets these requirements before installing OfficeConnect.&lt;/p&gt;
-&lt;h2 id="required-software"&gt;Required software&lt;/h2&gt;
-&lt;p&gt;All of the following must be installed before running the OfficeConnect installer:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;What you&amp;rsquo;ll build:&lt;/strong&gt; A 12-month actuals trend report showing GL account balances by period for a selected company, fully refreshable from Workday Financial Management.&lt;/p&gt;</description></item><item><title>System Requirements</title><link>https://officeconnectpro.com/wiki/system-requirements/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/system-requirements/</guid><description>&lt;p&gt;There are two OfficeConnect add-ins now, and they have different requirements. Pick the one that
+matches the platform you&amp;rsquo;re installing on.&lt;/p&gt;
 &lt;table&gt;
  &lt;thead&gt;
  &lt;tr&gt;
- &lt;th&gt;Software&lt;/th&gt;
- &lt;th&gt;Notes&lt;/th&gt;
+ &lt;th&gt;You&amp;rsquo;re installing on…&lt;/th&gt;
+ &lt;th&gt;Add-in&lt;/th&gt;
+ &lt;th&gt;Requirement summary&lt;/th&gt;
  &lt;/tr&gt;
  &lt;/thead&gt;
  &lt;tbody&gt;
  &lt;tr&gt;
- &lt;td&gt;&lt;strong&gt;WebView2 Runtime&lt;/strong&gt;&lt;/td&gt;
- &lt;td&gt;Required for the OfficeConnect sign-in UI&lt;/td&gt;
+ &lt;td&gt;Excel on Windows&lt;/td&gt;
+ &lt;td&gt;&lt;strong&gt;OfficeConnect&lt;/strong&gt; (desktop installer)&lt;/td&gt;
+ &lt;td&gt;Windows 11+, Office 2021/2024/365 MEC, 8 GB RAM&lt;/td&gt;
  &lt;/tr&gt;
  &lt;tr&gt;
- &lt;td&gt;&lt;strong&gt;Microsoft .NET Framework 4.8&lt;/strong&gt;&lt;/td&gt;
- &lt;td&gt;&lt;a href="https://dotnet.microsoft.com/download/dotnet-framework/net48"&gt;Download from Microsoft&lt;/a&gt;&lt;/td&gt;
- &lt;/tr&gt;
- &lt;tr&gt;
- &lt;td&gt;&lt;strong&gt;VSTO 2010&lt;/strong&gt;&lt;/td&gt;
- &lt;td&gt;Visual Studio Tools for Office runtime&lt;/td&gt;
- &lt;/tr&gt;
- &lt;tr&gt;
- &lt;td&gt;&lt;strong&gt;Workday Event Log Components&lt;/strong&gt;&lt;/td&gt;
- &lt;td&gt;Installed by the OfficeConnect setup wizard if you have admin rights&lt;/td&gt;
+ &lt;td&gt;Excel on Mac, or Excel Online&lt;/td&gt;
+ &lt;td&gt;&lt;strong&gt;OfficeConnect Cross-Platform&lt;/strong&gt; (Microsoft 365 add-in)&lt;/td&gt;
+ &lt;td&gt;Microsoft 365 Excel, nothing to install separately&lt;/td&gt;
  &lt;/tr&gt;
  &lt;/tbody&gt;
 &lt;/table&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;Tip:&lt;/strong&gt; If you have administrator rights on your machine, the per-user installer handles prerequisites automatically. If you don&amp;rsquo;t, ask your IT team to install these before you run OfficeConnect setup.&lt;/p&gt;</description></item><item><title>Task Pane Not Displaying Correctly</title><link>https://officeconnectpro.com/reference/troubleshoot/task-pane-not-displaying/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/reference/troubleshoot/task-pane-not-displaying/</guid><description>&lt;h2 id="symptom-reporting-pane-is-invisible-or-blank"&gt;Symptom: Reporting pane is invisible or blank&lt;/h2&gt;
+&lt;h2 id="windows-desktop-add-in"&gt;Windows desktop add-in&lt;/h2&gt;
+&lt;h3 id="required-software"&gt;Required software&lt;/h3&gt;
+&lt;p&gt;All of the following must be present before running the OfficeConnect installer:&lt;/p&gt;</description></item><item><title>Task Pane Not Displaying Correctly</title><link>https://officeconnectpro.com/reference/troubleshoot/task-pane-not-displaying/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/reference/troubleshoot/task-pane-not-displaying/</guid><description>&lt;h2 id="symptom-reporting-pane-is-invisible-or-blank"&gt;Symptom: Reporting pane is invisible or blank&lt;/h2&gt;
 &lt;p&gt;If the OfficeConnect Reporting pane disappears or shows as blank, it&amp;rsquo;s usually a display rendering issue in Excel.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Fix:&lt;/strong&gt;&lt;/p&gt;
 &lt;div class="step-block"&gt;
@@ -438,7 +433,53 @@ was closed: An unexpected error occurred on a send.
 &lt;/div&gt;
 
 &lt;h2 id="what-this-task-does"&gt;What this task does&lt;/h2&gt;
-&lt;p&gt;The &lt;strong&gt;Run Set Up Reporting Model&lt;/strong&gt; task replaced the earlier &lt;strong&gt;Set Up Financial Reporting and Analytics Data Model&lt;/strong&gt; task. It allows System Administrators to edit existing reporting data models — controlling the OfficeConnect-specific fields that determine how Financials data is structured and surfaced in Excel.&lt;/p&gt;</description></item><item><title>Cut, Copy &amp; Move Elements</title><link>https://officeconnectpro.com/wiki/build-reports/cut-copy-move-elements/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/build-reports/cut-copy-move-elements/</guid><description>&lt;p&gt;OfficeConnect provides its own cut, copy, and paste commands that move elements together with their metadata.&lt;/p&gt;
+&lt;p&gt;The &lt;strong&gt;Run Set Up Reporting Model&lt;/strong&gt; task replaced the earlier &lt;strong&gt;Set Up Financial Reporting and Analytics Data Model&lt;/strong&gt; task. It allows System Administrators to edit existing reporting data models — controlling the OfficeConnect-specific fields that determine how Financials data is structured and surfaced in Excel.&lt;/p&gt;</description></item><item><title>What's New in Workday OfficeConnect 2026R2</title><link>https://officeconnectpro.com/reference/whats-new/2026r2/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/reference/whats-new/2026r2/</guid><description>&lt;div class="oc-callout oc-callout--new" role="note" data-release="2026R2"&gt;
+ &lt;div class="oc-callout__icon" aria-hidden="true"&gt;
+ &lt;i class="fas fa-sparkles"&gt;&lt;/i&gt;
+ &lt;/div&gt;
+ &lt;div class="oc-callout__body"&gt;
+ &lt;strong class="oc-callout__label"&gt;New in 2026R2&lt;/strong&gt;
+ &lt;strong&gt;Client build 2026.209.1020.5640&lt;/strong&gt;, released &lt;strong&gt;September 18, 2026&lt;/strong&gt;. The headline change is
+&lt;strong&gt;OfficeConnect Cross-Platform&lt;/strong&gt; — one Excel add-in that runs on Mac, Windows, and Excel Online.
+ &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;p&gt;This is the first release where OfficeConnect is genuinely platform-agnostic. Everything before 2026R2
+was a Windows-only COM/VSTO add-in with no supported Mac or browser story.&lt;/p&gt;
+&lt;h2 id="at-a-glance"&gt;At a glance&lt;/h2&gt;
+&lt;table&gt;
+ &lt;thead&gt;
+ &lt;tr&gt;
+ &lt;th&gt;Change&lt;/th&gt;
+ &lt;th&gt;Audience&lt;/th&gt;
+ &lt;th&gt;Action&lt;/th&gt;
+ &lt;/tr&gt;
+ &lt;/thead&gt;
+ &lt;tbody&gt;
+ &lt;tr&gt;
+ &lt;td&gt;&lt;strong&gt;OfficeConnect Cross-Platform&lt;/strong&gt; — Mac, Windows, Excel Online&lt;/td&gt;
+ &lt;td&gt;Everyone&lt;/td&gt;
+ &lt;td&gt;Read &lt;a href="https://officeconnectpro.com/wiki/officeconnect-cross-platform/"&gt;OfficeConnect Cross-Platform&lt;/a&gt;&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td&gt;Windows add-in now requires &lt;strong&gt;Windows 11 or later&lt;/strong&gt;&lt;/td&gt;
+ &lt;td&gt;IT admins&lt;/td&gt;
+ &lt;td&gt;Re-check OS baseline before the next deployment wave&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td&gt;Reports are interchangeable between the two add-ins&lt;/td&gt;
+ &lt;td&gt;FP&amp;amp;A + IT&lt;/td&gt;
+ &lt;td&gt;No migration needed — &lt;a href="https://doc.workday.com/adaptive-planning/en-us/workday-adaptive-planning-documentation/officeconnect-reports/officeconnect-cross-platform/open-officeconnect-for-windows-reports-in-officeco.html"&gt;open reports in either add-in&lt;/a&gt;&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td&gt;Grace period wording published in days, not weeks&lt;/td&gt;
+ &lt;td&gt;IT admins&lt;/td&gt;
+ &lt;td&gt;See &lt;a href="https://officeconnectpro.com/reference/version-compatibility/"&gt;Version Compatibility&lt;/a&gt;&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2 id="the-headline-change-one-add-in-three-platforms"&gt;The headline change: one add-in, three platforms&lt;/h2&gt;
+&lt;p&gt;Workday now ships &lt;strong&gt;two&lt;/strong&gt; add-ins, and they share workbook formats:&lt;/p&gt;</description></item><item><title>Cut, Copy &amp; Move Elements</title><link>https://officeconnectpro.com/wiki/build-reports/cut-copy-move-elements/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/build-reports/cut-copy-move-elements/</guid><description>&lt;p&gt;OfficeConnect provides its own cut, copy, and paste commands that move elements together with their metadata.&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;&lt;strong&gt;Important:&lt;/strong&gt; Always use OfficeConnect&amp;rsquo;s own cut/copy/paste commands — not Excel&amp;rsquo;s standard Ctrl+C/Ctrl+V. Excel&amp;rsquo;s clipboard doesn&amp;rsquo;t carry the OfficeConnect element metadata; only OfficeConnect commands do.&lt;/p&gt;
 &lt;/blockquote&gt;
@@ -521,7 +562,19 @@ was closed: An unexpected error occurred on a send.
  &lt;/tr&gt;
  &lt;/tbody&gt;
 &lt;/table&gt;
-&lt;p&gt;Per-user installation is generally preferred — it lets users self-update and reduces IT overhead.&lt;/p&gt;</description></item><item><title>Check &amp; Update Your Version.</title><link>https://officeconnectpro.com/wiki/check-version/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/check-version/</guid><description>&lt;p&gt;Keeping OfficeConnect up to date is important — users on different versions may not be able to share workbooks. Check your version regularly and update with your team.&lt;/p&gt;
+&lt;p&gt;Per-user installation is generally preferred — it lets users self-update and reduces IT overhead.&lt;/p&gt;</description></item><item><title>Check &amp; Update Your Version</title><link>https://officeconnectpro.com/wiki/check-version/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/check-version/</guid><description>&lt;p&gt;Keeping OfficeConnect up to date is important — &lt;strong&gt;a workbook saved with a newer build can&amp;rsquo;t be opened or
+changed by people on an older build&lt;/strong&gt;. Check your version regularly and update as a team.&lt;/p&gt;
+&lt;div class="oc-callout oc-callout--new" role="note" data-release="2026R2"&gt;
+ &lt;div class="oc-callout__icon" aria-hidden="true"&gt;
+ &lt;i class="fas fa-sparkles"&gt;&lt;/i&gt;
+ &lt;/div&gt;
+ &lt;div class="oc-callout__body"&gt;
+ &lt;strong class="oc-callout__label"&gt;New in 2026R2&lt;/strong&gt;
+ Current build: &lt;strong&gt;2026.209.1020.5640&lt;/strong&gt;, released &lt;strong&gt;September 18, 2026&lt;/strong&gt;. Workday also ships mid-cycle
+service releases, so check the version page rather than assuming two updates a year.
+ &lt;/div&gt;
+&lt;/div&gt;
+
 &lt;h2 id="check-your-current-version"&gt;Check your current version&lt;/h2&gt;
 &lt;div class="step-block"&gt;
  &lt;div class="step-number"&gt;1&lt;/div&gt;
@@ -543,12 +596,12 @@ was closed: An unexpected error occurred on a send.
  &lt;div class="step-number"&gt;3&lt;/div&gt;
  &lt;div class="step-content"&gt;
  &lt;strong&gt;Click About&lt;/strong&gt;
- The About dialog shows your current version number (e.g., &lt;code&gt;2026.104.3019.3004&lt;/code&gt;).
+ The About dialog shows your current version number (e.g., &lt;code&gt;2026.209.1020.5640&lt;/code&gt;).
  &lt;/div&gt;
 &lt;/div&gt;
 
 &lt;h2 id="understand-the-version-number"&gt;Understand the version number&lt;/h2&gt;
-&lt;p&gt;OfficeConnect version numbers follow the pattern &lt;code&gt;YYYY.release.weekday.build&lt;/code&gt;, where &lt;code&gt;weekday&lt;/code&gt; encodes the week and day of the build.&lt;/p&gt;</description></item><item><title>Filter Reports by Company in OfficeConnect (Financials)</title><link>https://officeconnectpro.com/wiki/build-reports/financials/filter-by-company/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/build-reports/financials/filter-by-company/</guid><description>&lt;p&gt;In the Financials data source, &lt;strong&gt;Company&lt;/strong&gt; is the top-level org dimension — the equivalent of a legal entity or subsidiary in Workday Financial Management. Every Financials report must include at least one Company element to pull data. Here&amp;rsquo;s how to use it effectively.&lt;/p&gt;
+&lt;p&gt;OfficeConnect version numbers look like &lt;code&gt;2026.209.1020.5640&lt;/code&gt;:&lt;/p&gt;</description></item><item><title>Filter Reports by Company in OfficeConnect (Financials)</title><link>https://officeconnectpro.com/wiki/build-reports/financials/filter-by-company/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/build-reports/financials/filter-by-company/</guid><description>&lt;p&gt;In the Financials data source, &lt;strong&gt;Company&lt;/strong&gt; is the top-level org dimension — the equivalent of a legal entity or subsidiary in Workday Financial Management. Every Financials report must include at least one Company element to pull data. Here&amp;rsquo;s how to use it effectively.&lt;/p&gt;
 &lt;h2 id="single-company-report"&gt;Single-company report&lt;/h2&gt;
 &lt;ol&gt;
 &lt;li&gt;
@@ -587,7 +640,12 @@ was closed: An unexpected error occurred on a send.
 &lt;h2 id="remove-elements-from-multiple-locations"&gt;Remove elements from multiple locations&lt;/h2&gt;
 &lt;p&gt;To remove elements from several rows or columns at once:&lt;/p&gt;</description></item><item><title>Review &amp; Verify Applied Elements</title><link>https://officeconnectpro.com/wiki/build-reports/review-applied-elements/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/build-reports/review-applied-elements/</guid><description>&lt;p&gt;The &lt;strong&gt;Review tab&lt;/strong&gt; in the Workday OfficeConnect Reporting pane shows you a complete picture of what&amp;rsquo;s driving data in your report. Use it to verify elements are applied correctly before sharing or distributing a report — especially after you&amp;rsquo;ve used &lt;a href="https://officeconnectpro.com/wiki/build-reports/add-elements/"&gt;Add Elements&lt;/a&gt; to assemble rows and columns.&lt;/p&gt;
 &lt;h2 id="what-the-review-tab-shows"&gt;What the Review tab shows&lt;/h2&gt;
-&lt;p&gt;Select a cell, row, or column, then click the &lt;strong&gt;Review&lt;/strong&gt; tab. The sections you see depend on your selection:&lt;/p&gt;</description></item><item><title>Report on Intercompany Eliminations in OfficeConnect</title><link>https://officeconnectpro.com/wiki/build-reports/financials/intercompany-eliminations/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/build-reports/financials/intercompany-eliminations/</guid><description>&lt;p&gt;Intercompany eliminations remove transactions between entities in a consolidated group — preventing double-counting of intercompany revenue and expenses. OfficeConnect&amp;rsquo;s Financials data source surfaces these as data you can include or exclude in your reports.&lt;/p&gt;
+&lt;p&gt;Select a cell, row, or column, then click the &lt;strong&gt;Review&lt;/strong&gt; tab. The sections you see depend on your selection:&lt;/p&gt;</description></item><item><title>OfficeConnect Cross-Platform (Mac, Windows, Excel Online)</title><link>https://officeconnectpro.com/wiki/officeconnect-cross-platform/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/officeconnect-cross-platform/</guid><description>&lt;p&gt;OfficeConnect Cross-Platform is a Microsoft 365 Excel add-in. It connects to Workday Adaptive Planning
+and builds reports on &lt;strong&gt;Mac, Windows, and Excel Online&lt;/strong&gt; through one interface — the first time
+OfficeConnect has been available outside Windows.&lt;/p&gt;
+&lt;p&gt;It shares the workbook format with the Windows add-in: a workbook built in one can be opened,
+changed, and refreshed in the other. Different people in the same organization can be on different
+add-ins and still collaborate on the same files.&lt;/p&gt;</description></item><item><title>Report on Intercompany Eliminations in OfficeConnect</title><link>https://officeconnectpro.com/wiki/build-reports/financials/intercompany-eliminations/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/build-reports/financials/intercompany-eliminations/</guid><description>&lt;p&gt;Intercompany eliminations remove transactions between entities in a consolidated group — preventing double-counting of intercompany revenue and expenses. OfficeConnect&amp;rsquo;s Financials data source surfaces these as data you can include or exclude in your reports.&lt;/p&gt;
 &lt;h2 id="how-eliminations-appear-in-officeconnect"&gt;How eliminations appear in OfficeConnect&lt;/h2&gt;
 &lt;p&gt;When you report against a parent company (consolidated entity) in OfficeConnect, the data you see depends on your Workday Financial Management configuration:&lt;/p&gt;
 &lt;ul&gt;
@@ -733,45 +791,36 @@ was closed: An unexpected error occurred on a send.
  &lt;/div&gt;
  &lt;div class="oc-callout__body"&gt;
  &lt;strong class="oc-callout__label"&gt;New in 2026R1&lt;/strong&gt;
- Released &lt;strong&gt;March 14, 2026&lt;/strong&gt;. This page summarizes every OfficeConnect change in the release and links to deep-dive guides for the headline features.
+ Released &lt;strong&gt;March 14, 2026&lt;/strong&gt; as build &lt;strong&gt;2026.103.0323.4653&lt;/strong&gt;. A second build —
+&lt;strong&gt;2026.104.3019.3004&lt;/strong&gt; — followed on &lt;strong&gt;May 9, 2026&lt;/strong&gt;.
  &lt;/div&gt;
 &lt;/div&gt;
 
-&lt;h2 id="at-a-glance"&gt;At a glance&lt;/h2&gt;
+&lt;h2 id="what-shipped"&gt;What shipped&lt;/h2&gt;
 &lt;table&gt;
  &lt;thead&gt;
  &lt;tr&gt;
- &lt;th&gt;Change&lt;/th&gt;
- &lt;th&gt;Audience&lt;/th&gt;
- &lt;th&gt;Action&lt;/th&gt;
+ &lt;th&gt;Build&lt;/th&gt;
+ &lt;th&gt;Date&lt;/th&gt;
+ &lt;th&gt;Note&lt;/th&gt;
  &lt;/tr&gt;
  &lt;/thead&gt;
  &lt;tbody&gt;
  &lt;tr&gt;
- &lt;td&gt;&lt;strong&gt;View By&lt;/strong&gt; ribbon command&lt;/td&gt;
- &lt;td&gt;FP&amp;amp;A end users&lt;/td&gt;
- &lt;td&gt;Read &lt;a href="https://officeconnectpro.com/reference/whats-new/2026r1-view-by/"&gt;View By deep dive&lt;/a&gt;&lt;/td&gt;
+ &lt;td&gt;2026.103.0323.4653&lt;/td&gt;
+ &lt;td&gt;3/14/2026&lt;/td&gt;
+ &lt;td&gt;The 2026R1 cycle build&lt;/td&gt;
  &lt;/tr&gt;
  &lt;tr&gt;
- &lt;td&gt;&lt;strong&gt;Personal what-if scenarios&lt;/strong&gt;&lt;/td&gt;
- &lt;td&gt;FP&amp;amp;A end users&lt;/td&gt;
- &lt;td&gt;Read &lt;a href="https://officeconnectpro.com/reference/whats-new/2026r1-personal-scenarios/"&gt;Personal scenarios deep dive&lt;/a&gt;&lt;/td&gt;
- &lt;/tr&gt;
- &lt;tr&gt;
- &lt;td&gt;Forced upgrade prompt at sign-in&lt;/td&gt;
- &lt;td&gt;All users + admins&lt;/td&gt;
- &lt;td&gt;See &lt;a href="https://officeconnectpro.com/wiki/check-version/"&gt;Check &amp;amp; Update Your Version&lt;/a&gt;&lt;/td&gt;
- &lt;/tr&gt;
- &lt;tr&gt;
- &lt;td&gt;Broader Adaptive 2026R1 updates (Predictive Forecaster, Hubs, collaborative modeling security)&lt;/td&gt;
- &lt;td&gt;Adaptive admins (outside OfficeConnect)&lt;/td&gt;
- &lt;td&gt;Not covered here — see Workday docs&lt;/td&gt;
+ &lt;td&gt;2026.104.3019.3004&lt;/td&gt;
+ &lt;td&gt;5/9/2026&lt;/td&gt;
+ &lt;td&gt;Mid-cycle service release — the build most users were actually prompted to install&lt;/td&gt;
  &lt;/tr&gt;
  &lt;/tbody&gt;
 &lt;/table&gt;
-&lt;h2 id="the-headline-features"&gt;The headline features&lt;/h2&gt;
-&lt;h3 id="view-by--open-cell-data-in-a-separate-sheet"&gt;View By — open cell data in a separate sheet&lt;/h3&gt;
-&lt;p&gt;A new ribbon command, &lt;strong&gt;View By&lt;/strong&gt;, opens the underlying data behind any cell in a separate worksheet so you can manipulate it without breaking your main report. Useful for ad-hoc filtering and what-if analysis when you don&amp;rsquo;t want to touch the formatted template.&lt;/p&gt;</description></item><item><title>Build a Cash Flow Statement with OfficeConnect (Financials)</title><link>https://officeconnectpro.com/wiki/build-reports/financials/cash-flow-statement/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/build-reports/financials/cash-flow-statement/</guid><description>&lt;p&gt;A cash flow statement built in OfficeConnect pulls balance changes and net income directly from Workday Financial Management, eliminating the manual work of reconciling figures from Workday Report Writer into Excel. This tutorial builds an indirect-method statement — the most common format for external financial reporting.&lt;/p&gt;
+&lt;p&gt;The May build is the one that matters for planning. It established that OfficeConnect client updates are
+&lt;strong&gt;not&lt;/strong&gt; pinned to the March/September Adaptive Planning cadence — a mid-cycle build landed two months
+after R1 with no corresponding Adaptive Planning release.&lt;/p&gt;</description></item><item><title>Build a Cash Flow Statement with OfficeConnect (Financials)</title><link>https://officeconnectpro.com/wiki/build-reports/financials/cash-flow-statement/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/build-reports/financials/cash-flow-statement/</guid><description>&lt;p&gt;A cash flow statement built in OfficeConnect pulls balance changes and net income directly from Workday Financial Management, eliminating the manual work of reconciling figures from Workday Report Writer into Excel. This tutorial builds an indirect-method statement — the most common format for external financial reporting.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;What you&amp;rsquo;ll build:&lt;/strong&gt; A cash flow statement with Operating, Investing, and Financing Activities sections, all refreshable from Workday Financial Management.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;What you&amp;rsquo;ll need:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
@@ -1526,17 +1575,12 @@ When the YouTube video is ready, uncomment the section below and replace VIDEO_I
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h2 id="benchmark-table"&gt;Benchmark table&lt;/h2&gt;
-&lt;p&gt;The numbers below assume a healthy Adaptive Planning tenant, a wired or strong wireless network, and 64-bit Excel. Cut the workbook into one of these buckets by counting OfficeConnect formulas (Reporting pane → &lt;strong&gt;Review&lt;/strong&gt; tab → &lt;strong&gt;Workbook Elements&lt;/strong&gt; count).&lt;/p&gt;</description></item><item><title>View By — Open Cell Data in a New Sheet (2026R1)</title><link>https://officeconnectpro.com/reference/whats-new/2026r1-view-by/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/reference/whats-new/2026r1-view-by/</guid><description>&lt;div class="oc-callout oc-callout--new" role="note" data-release="2026R1"&gt;
- &lt;div class="oc-callout__icon" aria-hidden="true"&gt;
- &lt;i class="fas fa-sparkles"&gt;&lt;/i&gt;
- &lt;/div&gt;
- &lt;div class="oc-callout__body"&gt;
- &lt;strong class="oc-callout__label"&gt;New in 2026R1&lt;/strong&gt;
- &lt;strong&gt;View By&lt;/strong&gt; is new in Workday OfficeConnect 2026R1 (released March 14, 2026). It opens the data underlying any cell in a separate worksheet — so you can ad-hoc slice and filter without touching your formatted main report.
- &lt;/div&gt;
-&lt;/div&gt;
-
-&lt;p&gt;Before 2026R1, the typical way to dig into a number was &lt;a href="https://officeconnectpro.com/wiki/build-reports/cell-explorer-drill-down/"&gt;Cell Explorer / Drill Down&lt;/a&gt;, which is great for understanding &lt;strong&gt;which&lt;/strong&gt; elements contribute to a cell, but doesn&amp;rsquo;t give you a sandbox to manipulate the underlying intersection.&lt;/p&gt;</description></item><item><title>Write-Back to Adaptive from Excel: A Complete Guide</title><link>https://officeconnectpro.com/wiki/data-entry-writeback/writeback-complete-guide/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/data-entry-writeback/writeback-complete-guide/</guid><description>&lt;div class="oc-callout oc-callout--new" role="note" data-release="2025R1"&gt;
+&lt;p&gt;The numbers below assume a healthy Adaptive Planning tenant, a wired or strong wireless network, and 64-bit Excel. Cut the workbook into one of these buckets by counting OfficeConnect formulas (Reporting pane → &lt;strong&gt;Review&lt;/strong&gt; tab → &lt;strong&gt;Workbook Elements&lt;/strong&gt; count).&lt;/p&gt;</description></item><item><title>View By — Open Cell Data in a New Worksheet</title><link>https://officeconnectpro.com/reference/whats-new/view-by/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/reference/whats-new/view-by/</guid><description>&lt;p&gt;&lt;strong&gt;View By&lt;/strong&gt; lets a report user select an existing report cell and open the data behind it in a new
+worksheet as a new report — without disrupting the report they&amp;rsquo;re working in.&lt;/p&gt;
+&lt;p&gt;It&amp;rsquo;s not new. Workday introduced it in &lt;strong&gt;2024R1&lt;/strong&gt; (release date 2024-03-09) as &lt;strong&gt;View By Dimension for
+OfficeConnect for Financial Management&lt;/strong&gt;, and it&amp;rsquo;s still the fastest way to answer &amp;ldquo;what makes up this
+number?&amp;rdquo; without rebuilding the report by hand. An earlier version of this page dated it to 2026R1;
+that was wrong, and the correction matters if you&amp;rsquo;re deciding whether your tenant has the feature.&lt;/p&gt;</description></item><item><title>Write-Back to Adaptive from Excel: A Complete Guide</title><link>https://officeconnectpro.com/wiki/data-entry-writeback/writeback-complete-guide/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/data-entry-writeback/writeback-complete-guide/</guid><description>&lt;div class="oc-callout oc-callout--new" role="note" data-release="2025R1"&gt;
  &lt;div class="oc-callout__icon" aria-hidden="true"&gt;
  &lt;i class="fas fa-sparkles"&gt;&lt;/i&gt;
  &lt;/div&gt;
@@ -1903,33 +1947,18 @@ When the YouTube video is ready, uncomment the section below and replace VIDEO_I
 &lt;/table&gt;
 &lt;h2 id="account"&gt;Account&lt;/h2&gt;
 &lt;p&gt;&lt;strong&gt;Adaptive Planning:&lt;/strong&gt; A line item that holds a value, such as &lt;em&gt;Salaries&lt;/em&gt;, &lt;em&gt;Travel&lt;/em&gt;, or &lt;em&gt;Total Revenue&lt;/em&gt;. Accounts form a hierarchy — leaf accounts hold values, rollup accounts sum their children.&lt;/p&gt;</description></item><item><title>Automated MD&amp;A Draft with Workday OfficeConnect for Word</title><link>https://officeconnectpro.com/wiki/word-powerpoint/word/mda-automated-draft/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/word-powerpoint/word/mda-automated-draft/</guid><description>&lt;p&gt;The Management Discussion &amp;amp; Analysis (MD&amp;amp;A) narrative is the financial story that accompanies the numbers. Done well, it explains the period&amp;rsquo;s results in plain language. Done manually, every quarter someone types numbers from a closed P&amp;amp;L into Word and prays they get every comma right.&lt;/p&gt;
-&lt;p&gt;This article walks through building an MD&amp;amp;A Word template where every quantitative phrase pulls live from the Workday OfficeConnect Excel workbook. The CFO still writes the narrative; OfficeConnect handles the numbers.&lt;/p&gt;</description></item><item><title>Use OfficeConnect on Mac</title><link>https://officeconnectpro.com/reference/troubleshoot/officeconnect-on-mac/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/reference/troubleshoot/officeconnect-on-mac/</guid><description>&lt;p&gt;Workday OfficeConnect runs on Excel for Mac (Microsoft 365 subscription required). The core reporting experience — building reports, refreshing data, and navigating the Reporting pane — works the same as Windows. A few things are different, and a handful of Windows-only features are unavailable. This guide covers what you need to know.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;What you&amp;rsquo;ll need:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;A Mac running macOS 12 (Monterey) or later&lt;/li&gt;
-&lt;li&gt;Microsoft 365 with Excel for Mac (version 16.54 or later)&lt;/li&gt;
-&lt;li&gt;Workday OfficeConnect deployed by your IT admin, or access to install it from the Microsoft AppSource&lt;/li&gt;
-&lt;/ul&gt;
-&lt;hr&gt;
-&lt;h2 id="1-install-officeconnect-on-mac"&gt;1. Install OfficeConnect on Mac&lt;/h2&gt;
-&lt;ol&gt;
-&lt;li&gt;Open &lt;strong&gt;Excel for Mac&lt;/strong&gt; and sign in with your Microsoft 365 account.&lt;/li&gt;
-&lt;li&gt;Click the &lt;strong&gt;Insert&lt;/strong&gt; tab in the menu bar, then click &lt;strong&gt;Add-ins&lt;/strong&gt; (or &lt;strong&gt;Get Add-ins&lt;/strong&gt; depending on your Excel version).&lt;/li&gt;
-&lt;li&gt;In the Office Add-ins dialog, search for &lt;strong&gt;OfficeConnect&lt;/strong&gt; in the Store tab. If your IT admin deployed it centrally, look in the &lt;strong&gt;Admin Managed&lt;/strong&gt; tab instead.&lt;/li&gt;
-&lt;li&gt;Click &lt;strong&gt;Add&lt;/strong&gt;. After a moment, an &lt;strong&gt;OfficeConnect&lt;/strong&gt; tab appears in the Excel ribbon.&lt;/li&gt;
-&lt;/ol&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;Note:&lt;/strong&gt; If your organization deploys Workday OfficeConnect via a custom manifest URL, ask your IT admin for the manifest URL and install it via &lt;strong&gt;Insert → Add-ins → Upload My Add-in&lt;/strong&gt; (or the equivalent in your version of Excel for Mac).&lt;/p&gt;</description></item><item><title>Personal What-If Scenarios (2026R1)</title><link>https://officeconnectpro.com/reference/whats-new/2026r1-personal-scenarios/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/reference/whats-new/2026r1-personal-scenarios/</guid><description>&lt;div class="oc-callout oc-callout--new" role="note" data-release="2026R1"&gt;
- &lt;div class="oc-callout__icon" aria-hidden="true"&gt;
- &lt;i class="fas fa-sparkles"&gt;&lt;/i&gt;
- &lt;/div&gt;
- &lt;div class="oc-callout__body"&gt;
- &lt;strong class="oc-callout__label"&gt;New in 2026R1&lt;/strong&gt;
- &lt;strong&gt;Personal what-if scenarios&lt;/strong&gt; are new in Workday OfficeConnect 2026R1. End users can create their own scenario versions in Excel, branched from a parent version, without involving an Adaptive Planning administrator and without cluttering the shared version list.
- &lt;/div&gt;
-&lt;/div&gt;
-
-&lt;p&gt;Before 2026R1, every what-if version had to be created in Adaptive Planning by a planning admin or modeler — a slow process that produced a long, shared list of one-off versions. Personal scenarios solve both problems at once.&lt;/p&gt;</description></item><item><title>Refreshing All Slides Safely in a Workday OfficeConnect PowerPoint Deck</title><link>https://officeconnectpro.com/wiki/word-powerpoint/powerpoint/refresh-all-slides/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/word-powerpoint/powerpoint/refresh-all-slides/</guid><description>&lt;p&gt;The single failure mode that destroys a board-pack workflow is shipping a deck where some slides have current numbers and others have last month&amp;rsquo;s. Recipients lose trust in every number on every page. This article documents the refresh discipline that prevents it.&lt;/p&gt;
+&lt;p&gt;This article walks through building an MD&amp;amp;A Word template where every quantitative phrase pulls live from the Workday OfficeConnect Excel workbook. The CFO still writes the narrative; OfficeConnect handles the numbers.&lt;/p&gt;</description></item><item><title>OfficeConnect on Mac</title><link>https://officeconnectpro.com/reference/troubleshoot/officeconnect-on-mac/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/reference/troubleshoot/officeconnect-on-mac/</guid><description>&lt;p&gt;On a Mac you don&amp;rsquo;t install the Workday desktop add-in — Workday doesn&amp;rsquo;t ship it for macOS. You use
+&lt;strong&gt;OfficeConnect Cross-Platform&lt;/strong&gt;, a Microsoft 365 Excel add-in that runs on Mac, Windows, and Excel
+Online and reads the same workbooks as the Windows add-in.&lt;/p&gt;
+&lt;p&gt;That&amp;rsquo;s the important correction to the older advice on this page: OfficeConnect on a Mac is a
+JavaScript add-in, not a port of the COM/VSTO add-in, and a handful of Windows capabilities don&amp;rsquo;t exist
+in it.&lt;/p&gt;</description></item><item><title>Personal Scenarios (What-If) — Adaptive Planning</title><link>https://officeconnectpro.com/reference/whats-new/personal-scenarios/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/reference/whats-new/personal-scenarios/</guid><description>&lt;p&gt;Personal scenarios let you test changes to a plan &lt;strong&gt;without touching the plan version itself&lt;/strong&gt;. You
+branch from any version you can access, edit the branch, compare it to its base, and merge the changes
+back if you decide to keep them.&lt;/p&gt;
+&lt;p&gt;Workday introduced this in &lt;strong&gt;Adaptive Planning 2024R1&lt;/strong&gt; (release date 2024-03-09), not 2026R1 — an
+earlier version of this page had the date wrong. It&amp;rsquo;s also not a feature &lt;em&gt;of the OfficeConnect ribbon&lt;/em&gt;:
+scenarios live in Adaptive Planning&amp;rsquo;s &lt;strong&gt;Scenario Manager&lt;/strong&gt;, and OfficeConnect is one of the places you
+can then read them.&lt;/p&gt;</description></item><item><title>Refreshing All Slides Safely in a Workday OfficeConnect PowerPoint Deck</title><link>https://officeconnectpro.com/wiki/word-powerpoint/powerpoint/refresh-all-slides/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/word-powerpoint/powerpoint/refresh-all-slides/</guid><description>&lt;p&gt;The single failure mode that destroys a board-pack workflow is shipping a deck where some slides have current numbers and others have last month&amp;rsquo;s. Recipients lose trust in every number on every page. This article documents the refresh discipline that prevents it.&lt;/p&gt;
 &lt;p&gt;If you&amp;rsquo;re still building your first linked deck, start with &lt;a href="https://officeconnectpro.com/wiki/word-powerpoint/powerpoint/officeconnect-for-powerpoint/"&gt;OfficeConnect for PowerPoint&lt;/a&gt; and &lt;a href="https://officeconnectpro.com/wiki/word-powerpoint/powerpoint/board-pack-template/"&gt;Designing a Board Pack Template&lt;/a&gt;.&lt;/p&gt;
 &lt;h2 id="the-refresh-order-rule"&gt;The refresh order rule&lt;/h2&gt;
 &lt;p&gt;Always refresh in this order:&lt;/p&gt;
@@ -2017,57 +2046,68 @@ When the YouTube video is ready, uncomment the section below and replace VIDEO_I
  &lt;/div&gt;
 &lt;/div&gt;
 
-&lt;p&gt;Workday OfficeConnect doesn&amp;rsquo;t authenticate to Okta directly. Instead, OfficeConnect authenticates to Workday, and Workday uses Okta as its identity provider. This indirection is important — the configuration lives on the Workday side, not directly in OfficeConnect — and explains why many SSO problems surface as Workday auth failures rather than Okta errors.&lt;/p&gt;</description></item><item><title>Workday OfficeConnect Version Compatibility Matrix</title><link>https://officeconnectpro.com/reference/version-compatibility/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/reference/version-compatibility/</guid><description>&lt;p&gt;Workday ships OfficeConnect alongside Adaptive Planning releases on a roughly six-month cadence (R1 in spring, R2 in fall). Each release ships a new OfficeConnect client, and the older client is blocked at sign-in after a grace period.&lt;/p&gt;
-&lt;p&gt;This matrix tracks what&amp;rsquo;s compatible right now and what&amp;rsquo;s coming.&lt;/p&gt;
-&lt;div class="oc-callout oc-callout--new" role="note" data-release="2026R1"&gt;
+&lt;p&gt;Workday OfficeConnect doesn&amp;rsquo;t authenticate to Okta directly. Instead, OfficeConnect authenticates to Workday, and Workday uses Okta as its identity provider. This indirection is important — the configuration lives on the Workday side, not directly in OfficeConnect — and explains why many SSO problems surface as Workday auth failures rather than Okta errors.&lt;/p&gt;</description></item><item><title>Workday OfficeConnect Version Compatibility Matrix</title><link>https://officeconnectpro.com/reference/version-compatibility/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/reference/version-compatibility/</guid><description>&lt;p&gt;Workday releases OfficeConnect continuously rather than only at the two big Adaptive Planning releases —
+a major build each R1/R2 cycle, plus mid-cycle service releases. Each build prompts users to upgrade,
+and older builds are blocked at sign-in once their grace period expires.&lt;/p&gt;
+&lt;p&gt;This matrix tracks what&amp;rsquo;s compatible right now.&lt;/p&gt;
+&lt;div class="oc-callout oc-callout--new" role="note" data-release="2026R2"&gt;
  &lt;div class="oc-callout__icon" aria-hidden="true"&gt;
  &lt;i class="fas fa-sparkles"&gt;&lt;/i&gt;
  &lt;/div&gt;
  &lt;div class="oc-callout__body"&gt;
- &lt;strong class="oc-callout__label"&gt;New in 2026R1&lt;/strong&gt;
- Currently shipping: &lt;strong&gt;OfficeConnect 2026R1&lt;/strong&gt;, released March 14, 2026. See &lt;a href="https://officeconnectpro.com/reference/whats-new/2026r1/"&gt;What&amp;rsquo;s New in 2026R1&lt;/a&gt;.
+ &lt;strong class="oc-callout__label"&gt;New in 2026R2&lt;/strong&gt;
+ Currently shipping: &lt;strong&gt;OfficeConnect 2026.209.1020.5640&lt;/strong&gt;, released &lt;strong&gt;September 18, 2026&lt;/strong&gt;. This is the
+&lt;strong&gt;cross-platform&lt;/strong&gt; release — one add-in covering Mac, Windows, and Excel Online. See
+&lt;a href="https://officeconnectpro.com/reference/whats-new/2026r2/"&gt;What&amp;rsquo;s New in 2026R2&lt;/a&gt;.
  &lt;/div&gt;
 &lt;/div&gt;
 
-&lt;h2 id="current-support-matrix"&gt;Current support matrix&lt;/h2&gt;
+&lt;h2 id="current-client-builds"&gt;Current client builds&lt;/h2&gt;
 &lt;table&gt;
  &lt;thead&gt;
  &lt;tr&gt;
- &lt;th&gt;Workday Release&lt;/th&gt;
- &lt;th&gt;OfficeConnect client&lt;/th&gt;
- &lt;th&gt;Status&lt;/th&gt;
+ &lt;th&gt;Client build&lt;/th&gt;
+ &lt;th&gt;Release date&lt;/th&gt;
  &lt;th&gt;Notes&lt;/th&gt;
  &lt;/tr&gt;
  &lt;/thead&gt;
  &lt;tbody&gt;
  &lt;tr&gt;
- &lt;td&gt;&lt;strong&gt;2026R1&lt;/strong&gt;&lt;/td&gt;
+ &lt;td&gt;&lt;strong&gt;2026.209.1020.5640&lt;/strong&gt;&lt;/td&gt;
+ &lt;td&gt;9/18/2026&lt;/td&gt;
+ &lt;td&gt;Current. 2026R2 — OfficeConnect Cross-Platform ships for Mac and Excel Online&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td&gt;2026.104.3019.3004&lt;/td&gt;
+ &lt;td&gt;5/9/2026&lt;/td&gt;
+ &lt;td&gt;Mid-cycle service release&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td&gt;2026.103.0323.4653&lt;/td&gt;
+ &lt;td&gt;3/14/2026&lt;/td&gt;
  &lt;td&gt;2026R1&lt;/td&gt;
- &lt;td&gt;Current — fully supported&lt;/td&gt;
- &lt;td&gt;Released March 14, 2026. Adds View By and personal what-if scenarios.&lt;/td&gt;
  &lt;/tr&gt;
  &lt;tr&gt;
- &lt;td&gt;&lt;strong&gt;2025R2&lt;/strong&gt;&lt;/td&gt;
- &lt;td&gt;2025R2 or 2026R1&lt;/td&gt;
- &lt;td&gt;Supported with grace period&lt;/td&gt;
- &lt;td&gt;September 2025 release. End-of-life when 2026R2 ships (fall 2026).&lt;/td&gt;
+ &lt;td&gt;2025.209.1214.3837&lt;/td&gt;
+ &lt;td&gt;9/20/2025&lt;/td&gt;
+ &lt;td&gt;2025R2&lt;/td&gt;
  &lt;/tr&gt;
  &lt;tr&gt;
- &lt;td&gt;&lt;strong&gt;2025R1&lt;/strong&gt;&lt;/td&gt;
- &lt;td&gt;2025R1 or newer&lt;/td&gt;
- &lt;td&gt;Outside grace window — clients blocked at sign-in&lt;/td&gt;
- &lt;td&gt;Introduced write-back. Upgrade is mandatory.&lt;/td&gt;
+ &lt;td&gt;2025.102.1819.1857&lt;/td&gt;
+ &lt;td&gt;3/15/2025&lt;/td&gt;
+ &lt;td&gt;2025R1 — introduced write-back&lt;/td&gt;
  &lt;/tr&gt;
  &lt;tr&gt;
- &lt;td&gt;&lt;strong&gt;2024R2&lt;/strong&gt; and earlier&lt;/td&gt;
- &lt;td&gt;—&lt;/td&gt;
- &lt;td&gt;Unsupported&lt;/td&gt;
- &lt;td&gt;Client blocked at sign-in. Upgrade immediately.&lt;/td&gt;
+ &lt;td&gt;2024.209.1006.0116&lt;/td&gt;
+ &lt;td&gt;9/21/2024&lt;/td&gt;
+ &lt;td&gt;2024R2&lt;/td&gt;
  &lt;/tr&gt;
  &lt;/tbody&gt;
 &lt;/table&gt;
-&lt;h2 id="forced-upgrade-grace-periods"&gt;Forced-upgrade grace periods&lt;/h2&gt;
-&lt;p&gt;Each release has a grace period during which the prior client can still sign in. After the grace ends, the older client is blocked.&lt;/p&gt;</description></item><item><title>Common Workday OfficeConnect Write-Back Errors</title><link>https://officeconnectpro.com/wiki/data-entry-writeback/writeback-errors/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/data-entry-writeback/writeback-errors/</guid><description>&lt;p&gt;Write-back errors in Workday OfficeConnect look intimidating but almost always trace to one of seven causes. This article is the catalog — symptom, root cause, fix, prevention — to use as a lookup when a submit fails.&lt;/p&gt;
+&lt;p&gt;A new build becomes downloadable after midnight PT on the day &lt;em&gt;after&lt;/em&gt; its release date. The authoritative
+list is Workday&amp;rsquo;s &lt;a href="https://doc.workday.com/adaptive-planning/en-us/workday-adaptive-planning-documentation/officeconnect-reports/using-officeconnect/install-and-set-up-officeconnect/urq1636766637598.html"&gt;Reference: Current Version and Version History&lt;/a&gt; —
+Workday states on that page that the table may lag, and points to the Workday Community post
+&amp;ldquo;Check and Update Your Version of OfficeConnect&amp;rdquo; for the very latest.&lt;/p&gt;</description></item><item><title>Common Workday OfficeConnect Write-Back Errors</title><link>https://officeconnectpro.com/wiki/data-entry-writeback/writeback-errors/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/data-entry-writeback/writeback-errors/</guid><description>&lt;p&gt;Write-back errors in Workday OfficeConnect look intimidating but almost always trace to one of seven causes. This article is the catalog — symptom, root cause, fix, prevention — to use as a lookup when a submit fails.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;What you&amp;rsquo;ll need:&lt;/strong&gt; a workbook returning a write-back error, the exact error text, and (for some fixes) access to your Adaptive Planning admin.&lt;/p&gt;
 &lt;hr&gt;
 &lt;h2 id="error-1--cannot-write-to-non-leaf-intersection"&gt;Error 1 — &amp;ldquo;Cannot write to non-leaf intersection&amp;rdquo;&lt;/h2&gt;

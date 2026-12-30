@@ -496,17 +496,12 @@ When the YouTube video is ready, uncomment the section below and replace VIDEO_I
  &lt;div class="step-number"&gt;9&lt;/div&gt;
  &lt;div class="step-content"&gt;
  &lt;strong&gt;Write the variance formula&lt;/strong&gt;
- &lt;p&gt;Click &lt;strong&gt;D3&lt;/strong&gt; and enter:&lt;/p&gt;</description></item><item><title>View By — Open Cell Data in a New Sheet (2026R1)</title><link>https://officeconnectpro.com/reference/whats-new/2026r1-view-by/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/reference/whats-new/2026r1-view-by/</guid><description>&lt;div class="oc-callout oc-callout--new" role="note" data-release="2026R1"&gt;
- &lt;div class="oc-callout__icon" aria-hidden="true"&gt;
- &lt;i class="fas fa-sparkles"&gt;&lt;/i&gt;
- &lt;/div&gt;
- &lt;div class="oc-callout__body"&gt;
- &lt;strong class="oc-callout__label"&gt;New in 2026R1&lt;/strong&gt;
- &lt;strong&gt;View By&lt;/strong&gt; is new in Workday OfficeConnect 2026R1 (released March 14, 2026). It opens the data underlying any cell in a separate worksheet — so you can ad-hoc slice and filter without touching your formatted main report.
- &lt;/div&gt;
-&lt;/div&gt;
-
-&lt;p&gt;Before 2026R1, the typical way to dig into a number was &lt;a href="https://officeconnectpro.com/wiki/build-reports/cell-explorer-drill-down/"&gt;Cell Explorer / Drill Down&lt;/a&gt;, which is great for understanding &lt;strong&gt;which&lt;/strong&gt; elements contribute to a cell, but doesn&amp;rsquo;t give you a sandbox to manipulate the underlying intersection.&lt;/p&gt;</description></item><item><title>Write-Back to Adaptive from Excel: A Complete Guide</title><link>https://officeconnectpro.com/wiki/data-entry-writeback/writeback-complete-guide/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/data-entry-writeback/writeback-complete-guide/</guid><description>&lt;div class="oc-callout oc-callout--new" role="note" data-release="2025R1"&gt;
+ &lt;p&gt;Click &lt;strong&gt;D3&lt;/strong&gt; and enter:&lt;/p&gt;</description></item><item><title>View By — Open Cell Data in a New Worksheet</title><link>https://officeconnectpro.com/reference/whats-new/view-by/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/reference/whats-new/view-by/</guid><description>&lt;p&gt;&lt;strong&gt;View By&lt;/strong&gt; lets a report user select an existing report cell and open the data behind it in a new
+worksheet as a new report — without disrupting the report they&amp;rsquo;re working in.&lt;/p&gt;
+&lt;p&gt;It&amp;rsquo;s not new. Workday introduced it in &lt;strong&gt;2024R1&lt;/strong&gt; (release date 2024-03-09) as &lt;strong&gt;View By Dimension for
+OfficeConnect for Financial Management&lt;/strong&gt;, and it&amp;rsquo;s still the fastest way to answer &amp;ldquo;what makes up this
+number?&amp;rdquo; without rebuilding the report by hand. An earlier version of this page dated it to 2026R1;
+that was wrong, and the correction matters if you&amp;rsquo;re deciding whether your tenant has the feature.&lt;/p&gt;</description></item><item><title>Write-Back to Adaptive from Excel: A Complete Guide</title><link>https://officeconnectpro.com/wiki/data-entry-writeback/writeback-complete-guide/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/data-entry-writeback/writeback-complete-guide/</guid><description>&lt;div class="oc-callout oc-callout--new" role="note" data-release="2025R1"&gt;
  &lt;div class="oc-callout__icon" aria-hidden="true"&gt;
  &lt;i class="fas fa-sparkles"&gt;&lt;/i&gt;
  &lt;/div&gt;
@@ -611,17 +606,13 @@ When the YouTube video is ready, uncomment the section below and replace VIDEO_I
 &lt;li&gt;Publish to PowerPoint — see &lt;a href="https://officeconnectpro.com/wiki/word-powerpoint/powerpoint/officeconnect-for-powerpoint/"&gt;OfficeConnect for PowerPoint&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</description></item><item><title>Build a Formatted Executive Report for Distribution</title><link>https://officeconnectpro.com/wiki/build-reports/formatted-executive-report/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/build-reports/formatted-executive-report/</guid><description>&lt;p&gt;A raw OfficeConnect report shows the right numbers, but an executive report needs to look the part. This tutorial walks through building a formatted P&amp;amp;L summary with branding, clean layout, and print-ready page setup — the kind of report you can share as a PDF without touching it in PowerPoint first.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;What you&amp;rsquo;ll build:&lt;/strong&gt; A one-page executive P&amp;amp;L summary with a header, logo, formatted number columns, and page layout configured for PDF export.&lt;/p&gt;</description></item><item><title>Automated MD&amp;A Draft with Workday OfficeConnect for Word</title><link>https://officeconnectpro.com/wiki/word-powerpoint/word/mda-automated-draft/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/word-powerpoint/word/mda-automated-draft/</guid><description>&lt;p&gt;The Management Discussion &amp;amp; Analysis (MD&amp;amp;A) narrative is the financial story that accompanies the numbers. Done well, it explains the period&amp;rsquo;s results in plain language. Done manually, every quarter someone types numbers from a closed P&amp;amp;L into Word and prays they get every comma right.&lt;/p&gt;
-&lt;p&gt;This article walks through building an MD&amp;amp;A Word template where every quantitative phrase pulls live from the Workday OfficeConnect Excel workbook. The CFO still writes the narrative; OfficeConnect handles the numbers.&lt;/p&gt;</description></item><item><title>Personal What-If Scenarios (2026R1)</title><link>https://officeconnectpro.com/reference/whats-new/2026r1-personal-scenarios/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/reference/whats-new/2026r1-personal-scenarios/</guid><description>&lt;div class="oc-callout oc-callout--new" role="note" data-release="2026R1"&gt;
- &lt;div class="oc-callout__icon" aria-hidden="true"&gt;
- &lt;i class="fas fa-sparkles"&gt;&lt;/i&gt;
- &lt;/div&gt;
- &lt;div class="oc-callout__body"&gt;
- &lt;strong class="oc-callout__label"&gt;New in 2026R1&lt;/strong&gt;
- &lt;strong&gt;Personal what-if scenarios&lt;/strong&gt; are new in Workday OfficeConnect 2026R1. End users can create their own scenario versions in Excel, branched from a parent version, without involving an Adaptive Planning administrator and without cluttering the shared version list.
- &lt;/div&gt;
-&lt;/div&gt;
-
-&lt;p&gt;Before 2026R1, every what-if version had to be created in Adaptive Planning by a planning admin or modeler — a slow process that produced a long, shared list of one-off versions. Personal scenarios solve both problems at once.&lt;/p&gt;</description></item><item><title>Set Up Workday SSO</title><link>https://officeconnectpro.com/wiki/admin/configure/workday-sso/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/admin/configure/workday-sso/</guid><description>&lt;div class="oc-callout oc-callout--admin admin-note" role="note"&gt;
+&lt;p&gt;This article walks through building an MD&amp;amp;A Word template where every quantitative phrase pulls live from the Workday OfficeConnect Excel workbook. The CFO still writes the narrative; OfficeConnect handles the numbers.&lt;/p&gt;</description></item><item><title>Personal Scenarios (What-If) — Adaptive Planning</title><link>https://officeconnectpro.com/reference/whats-new/personal-scenarios/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/reference/whats-new/personal-scenarios/</guid><description>&lt;p&gt;Personal scenarios let you test changes to a plan &lt;strong&gt;without touching the plan version itself&lt;/strong&gt;. You
+branch from any version you can access, edit the branch, compare it to its base, and merge the changes
+back if you decide to keep them.&lt;/p&gt;
+&lt;p&gt;Workday introduced this in &lt;strong&gt;Adaptive Planning 2024R1&lt;/strong&gt; (release date 2024-03-09), not 2026R1 — an
+earlier version of this page had the date wrong. It&amp;rsquo;s also not a feature &lt;em&gt;of the OfficeConnect ribbon&lt;/em&gt;:
+scenarios live in Adaptive Planning&amp;rsquo;s &lt;strong&gt;Scenario Manager&lt;/strong&gt;, and OfficeConnect is one of the places you
+can then read them.&lt;/p&gt;</description></item><item><title>Set Up Workday SSO</title><link>https://officeconnectpro.com/wiki/admin/configure/workday-sso/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/admin/configure/workday-sso/</guid><description>&lt;div class="oc-callout oc-callout--admin admin-note" role="note"&gt;
  &lt;div class="oc-callout__icon" aria-hidden="true"&gt;
  &lt;i class="fas fa-wrench"&gt;&lt;/i&gt;
  &lt;/div&gt;

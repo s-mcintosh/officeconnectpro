@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Compatibility on OfficeConnectPro</title><link>https://officeconnectpro.com/tags/compatibility/</link><description>Recent content in Compatibility on OfficeConnectPro</description><generator>Hugo</generator><language>en</language><atom:link href="https://officeconnectpro.com/tags/compatibility/index.xml" rel="self" type="application/rss+xml"/><item><title>Workday OfficeConnect Version Compatibility Matrix</title><link>https://officeconnectpro.com/reference/version-compatibility/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/reference/version-compatibility/</guid><description>&lt;p&gt;Workday releases OfficeConnect continuously rather than only at the two big Adaptive Planning releases —
+a major build each R1/R2 cycle, plus mid-cycle service releases. Each build prompts users to upgrade,
+and older builds are blocked at sign-in once their grace period expires.&lt;/p&gt;
+&lt;p&gt;This matrix tracks what&amp;rsquo;s compatible right now.&lt;/p&gt;
+&lt;div class="oc-callout oc-callout--new" role="note" data-release="2026R2"&gt;
+ &lt;div class="oc-callout__icon" aria-hidden="true"&gt;
+ &lt;i class="fas fa-sparkles"&gt;&lt;/i&gt;
+ &lt;/div&gt;
+ &lt;div class="oc-callout__body"&gt;
+ &lt;strong class="oc-callout__label"&gt;New in 2026R2&lt;/strong&gt;
+ Currently shipping: &lt;strong&gt;OfficeConnect 2026.209.1020.5640&lt;/strong&gt;, released &lt;strong&gt;September 18, 2026&lt;/strong&gt;. This is the
+&lt;strong&gt;cross-platform&lt;/strong&gt; release — one add-in covering Mac, Windows, and Excel Online. See
+&lt;a href="https://officeconnectpro.com/reference/whats-new/2026r2/"&gt;What&amp;rsquo;s New in 2026R2&lt;/a&gt;.
+ &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;h2 id="current-client-builds"&gt;Current client builds&lt;/h2&gt;
+&lt;table&gt;
+ &lt;thead&gt;
+ &lt;tr&gt;
+ &lt;th&gt;Client build&lt;/th&gt;
+ &lt;th&gt;Release date&lt;/th&gt;
+ &lt;th&gt;Notes&lt;/th&gt;
+ &lt;/tr&gt;
+ &lt;/thead&gt;
+ &lt;tbody&gt;
+ &lt;tr&gt;
+ &lt;td&gt;&lt;strong&gt;2026.209.1020.5640&lt;/strong&gt;&lt;/td&gt;
+ &lt;td&gt;9/18/2026&lt;/td&gt;
+ &lt;td&gt;Current. 2026R2 — OfficeConnect Cross-Platform ships for Mac and Excel Online&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td&gt;2026.104.3019.3004&lt;/td&gt;
+ &lt;td&gt;5/9/2026&lt;/td&gt;
+ &lt;td&gt;Mid-cycle service release&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td&gt;2026.103.0323.4653&lt;/td&gt;
+ &lt;td&gt;3/14/2026&lt;/td&gt;
+ &lt;td&gt;2026R1&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td&gt;2025.209.1214.3837&lt;/td&gt;
+ &lt;td&gt;9/20/2025&lt;/td&gt;
+ &lt;td&gt;2025R2&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td&gt;2025.102.1819.1857&lt;/td&gt;
+ &lt;td&gt;3/15/2025&lt;/td&gt;
+ &lt;td&gt;2025R1 — introduced write-back&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td&gt;2024.209.1006.0116&lt;/td&gt;
+ &lt;td&gt;9/21/2024&lt;/td&gt;
+ &lt;td&gt;2024R2&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;A new build becomes downloadable after midnight PT on the day &lt;em&gt;after&lt;/em&gt; its release date. The authoritative
+list is Workday&amp;rsquo;s &lt;a href="https://doc.workday.com/adaptive-planning/en-us/workday-adaptive-planning-documentation/officeconnect-reports/using-officeconnect/install-and-set-up-officeconnect/urq1636766637598.html"&gt;Reference: Current Version and Version History&lt;/a&gt; —
+Workday states on that page that the table may lag, and points to the Workday Community post
+&amp;ldquo;Check and Update Your Version of OfficeConnect&amp;rdquo; for the very latest.&lt;/p&gt;</description></item></channel></rss>

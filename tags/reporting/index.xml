@@ -1067,17 +1067,12 @@ When the YouTube video is ready, uncomment the section below and replace VIDEO_I
  &lt;/tr&gt;
  &lt;/tbody&gt;
 &lt;/table&gt;
-&lt;p&gt;If you&amp;rsquo;re truly torn — pick OfficeConnect. The audience for finance reporting overwhelmingly works in Excel, and OfficeConnect&amp;rsquo;s refresh model means you keep the live data connection without sacrificing the format.&lt;/p&gt;</description></item><item><title>View By — Open Cell Data in a New Sheet (2026R1)</title><link>https://officeconnectpro.com/reference/whats-new/2026r1-view-by/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/reference/whats-new/2026r1-view-by/</guid><description>&lt;div class="oc-callout oc-callout--new" role="note" data-release="2026R1"&gt;
- &lt;div class="oc-callout__icon" aria-hidden="true"&gt;
- &lt;i class="fas fa-sparkles"&gt;&lt;/i&gt;
- &lt;/div&gt;
- &lt;div class="oc-callout__body"&gt;
- &lt;strong class="oc-callout__label"&gt;New in 2026R1&lt;/strong&gt;
- &lt;strong&gt;View By&lt;/strong&gt; is new in Workday OfficeConnect 2026R1 (released March 14, 2026). It opens the data underlying any cell in a separate worksheet — so you can ad-hoc slice and filter without touching your formatted main report.
- &lt;/div&gt;
-&lt;/div&gt;
-
-&lt;p&gt;Before 2026R1, the typical way to dig into a number was &lt;a href="https://officeconnectpro.com/wiki/build-reports/cell-explorer-drill-down/"&gt;Cell Explorer / Drill Down&lt;/a&gt;, which is great for understanding &lt;strong&gt;which&lt;/strong&gt; elements contribute to a cell, but doesn&amp;rsquo;t give you a sandbox to manipulate the underlying intersection.&lt;/p&gt;</description></item><item><title>Build a Department P&amp;L Report in OfficeConnect</title><link>https://officeconnectpro.com/wiki/build-reports/department-pl-report/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/build-reports/department-pl-report/</guid><description>&lt;p&gt;A department P&amp;amp;L shows revenue, expenses, and net income for each business unit in the same workbook. OfficeConnect&amp;rsquo;s Level dimension makes this straightforward — one row set per department, all pulling live data from the same Adaptive Planning model.&lt;/p&gt;
+&lt;p&gt;If you&amp;rsquo;re truly torn — pick OfficeConnect. The audience for finance reporting overwhelmingly works in Excel, and OfficeConnect&amp;rsquo;s refresh model means you keep the live data connection without sacrificing the format.&lt;/p&gt;</description></item><item><title>View By — Open Cell Data in a New Worksheet</title><link>https://officeconnectpro.com/reference/whats-new/view-by/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/reference/whats-new/view-by/</guid><description>&lt;p&gt;&lt;strong&gt;View By&lt;/strong&gt; lets a report user select an existing report cell and open the data behind it in a new
+worksheet as a new report — without disrupting the report they&amp;rsquo;re working in.&lt;/p&gt;
+&lt;p&gt;It&amp;rsquo;s not new. Workday introduced it in &lt;strong&gt;2024R1&lt;/strong&gt; (release date 2024-03-09) as &lt;strong&gt;View By Dimension for
+OfficeConnect for Financial Management&lt;/strong&gt;, and it&amp;rsquo;s still the fastest way to answer &amp;ldquo;what makes up this
+number?&amp;rdquo; without rebuilding the report by hand. An earlier version of this page dated it to 2026R1;
+that was wrong, and the correction matters if you&amp;rsquo;re deciding whether your tenant has the feature.&lt;/p&gt;</description></item><item><title>Build a Department P&amp;L Report in OfficeConnect</title><link>https://officeconnectpro.com/wiki/build-reports/department-pl-report/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/build-reports/department-pl-report/</guid><description>&lt;p&gt;A department P&amp;amp;L shows revenue, expenses, and net income for each business unit in the same workbook. OfficeConnect&amp;rsquo;s Level dimension makes this straightforward — one row set per department, all pulling live data from the same Adaptive Planning model.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;What you&amp;rsquo;ll build:&lt;/strong&gt; A P&amp;amp;L report with accounts as rows and departments as column groups, refreshable from Adaptive Planning.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;What you&amp;rsquo;ll need:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;

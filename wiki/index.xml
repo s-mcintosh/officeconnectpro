@@ -27,37 +27,32 @@
 &lt;/table&gt;
 &lt;h2 id="how-it-works"&gt;How it works&lt;/h2&gt;
 &lt;p&gt;OfficeConnect appears as an extra tab in the Excel, Word, and PowerPoint ribbons after installation.&lt;/p&gt;</description></item><item><title>Your First 30 Minutes with Workday OfficeConnect</title><link>https://officeconnectpro.com/wiki/first-30-minutes/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/first-30-minutes/</guid><description>&lt;p&gt;This is the fastest path from &amp;ldquo;Workday OfficeConnect isn&amp;rsquo;t installed yet&amp;rdquo; to &amp;ldquo;I have a refreshable Excel report showing live Adaptive Planning data.&amp;rdquo; It threads together the canonical guides for each step so you don&amp;rsquo;t have to figure out the right order.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;What you&amp;rsquo;ll have at the end:&lt;/strong&gt; A working OfficeConnect installation, a tenant connection, and an Excel workbook with at least one live account/period/version intersection pulling from your Workday tenant.&lt;/p&gt;</description></item><item><title>System Requirements</title><link>https://officeconnectpro.com/wiki/system-requirements/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/system-requirements/</guid><description>&lt;p&gt;Verify your machine meets these requirements before installing OfficeConnect.&lt;/p&gt;
-&lt;h2 id="required-software"&gt;Required software&lt;/h2&gt;
-&lt;p&gt;All of the following must be installed before running the OfficeConnect installer:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;What you&amp;rsquo;ll have at the end:&lt;/strong&gt; A working OfficeConnect installation, a tenant connection, and an Excel workbook with at least one live account/period/version intersection pulling from your Workday tenant.&lt;/p&gt;</description></item><item><title>System Requirements</title><link>https://officeconnectpro.com/wiki/system-requirements/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/system-requirements/</guid><description>&lt;p&gt;There are two OfficeConnect add-ins now, and they have different requirements. Pick the one that
+matches the platform you&amp;rsquo;re installing on.&lt;/p&gt;
 &lt;table&gt;
  &lt;thead&gt;
  &lt;tr&gt;
- &lt;th&gt;Software&lt;/th&gt;
- &lt;th&gt;Notes&lt;/th&gt;
+ &lt;th&gt;You&amp;rsquo;re installing on…&lt;/th&gt;
+ &lt;th&gt;Add-in&lt;/th&gt;
+ &lt;th&gt;Requirement summary&lt;/th&gt;
  &lt;/tr&gt;
  &lt;/thead&gt;
  &lt;tbody&gt;
  &lt;tr&gt;
- &lt;td&gt;&lt;strong&gt;WebView2 Runtime&lt;/strong&gt;&lt;/td&gt;
- &lt;td&gt;Required for the OfficeConnect sign-in UI&lt;/td&gt;
+ &lt;td&gt;Excel on Windows&lt;/td&gt;
+ &lt;td&gt;&lt;strong&gt;OfficeConnect&lt;/strong&gt; (desktop installer)&lt;/td&gt;
+ &lt;td&gt;Windows 11+, Office 2021/2024/365 MEC, 8 GB RAM&lt;/td&gt;
  &lt;/tr&gt;
  &lt;tr&gt;
- &lt;td&gt;&lt;strong&gt;Microsoft .NET Framework 4.8&lt;/strong&gt;&lt;/td&gt;
- &lt;td&gt;&lt;a href="https://dotnet.microsoft.com/download/dotnet-framework/net48"&gt;Download from Microsoft&lt;/a&gt;&lt;/td&gt;
- &lt;/tr&gt;
- &lt;tr&gt;
- &lt;td&gt;&lt;strong&gt;VSTO 2010&lt;/strong&gt;&lt;/td&gt;
- &lt;td&gt;Visual Studio Tools for Office runtime&lt;/td&gt;
- &lt;/tr&gt;
- &lt;tr&gt;
- &lt;td&gt;&lt;strong&gt;Workday Event Log Components&lt;/strong&gt;&lt;/td&gt;
- &lt;td&gt;Installed by the OfficeConnect setup wizard if you have admin rights&lt;/td&gt;
+ &lt;td&gt;Excel on Mac, or Excel Online&lt;/td&gt;
+ &lt;td&gt;&lt;strong&gt;OfficeConnect Cross-Platform&lt;/strong&gt; (Microsoft 365 add-in)&lt;/td&gt;
+ &lt;td&gt;Microsoft 365 Excel, nothing to install separately&lt;/td&gt;
  &lt;/tr&gt;
  &lt;/tbody&gt;
 &lt;/table&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;Tip:&lt;/strong&gt; If you have administrator rights on your machine, the per-user installer handles prerequisites automatically. If you don&amp;rsquo;t, ask your IT team to install these before you run OfficeConnect setup.&lt;/p&gt;</description></item><item><title>Install as an End User</title><link>https://officeconnectpro.com/wiki/install-end-user/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/install-end-user/</guid><description>&lt;p&gt;Follow these steps to install OfficeConnect on your own Windows machine. You&amp;rsquo;ll need administrator rights, or IT must pre-install the prerequisites.&lt;/p&gt;
+&lt;h2 id="windows-desktop-add-in"&gt;Windows desktop add-in&lt;/h2&gt;
+&lt;h3 id="required-software"&gt;Required software&lt;/h3&gt;
+&lt;p&gt;All of the following must be present before running the OfficeConnect installer:&lt;/p&gt;</description></item><item><title>Install as an End User</title><link>https://officeconnectpro.com/wiki/install-end-user/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/install-end-user/</guid><description>&lt;p&gt;Follow these steps to install OfficeConnect on your own Windows machine. You&amp;rsquo;ll need administrator rights, or IT must pre-install the prerequisites.&lt;/p&gt;
 &lt;h2 id="prerequisites"&gt;Prerequisites&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;All &lt;a href="https://officeconnectpro.com/wiki/system-requirements/"&gt;system requirements&lt;/a&gt; are met&lt;/li&gt;
@@ -116,7 +111,19 @@
  &lt;/tr&gt;
  &lt;/tbody&gt;
 &lt;/table&gt;
-&lt;p&gt;Per-user installation is generally preferred — it lets users self-update and reduces IT overhead.&lt;/p&gt;</description></item><item><title>Check &amp; Update Your Version.</title><link>https://officeconnectpro.com/wiki/check-version/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/check-version/</guid><description>&lt;p&gt;Keeping OfficeConnect up to date is important — users on different versions may not be able to share workbooks. Check your version regularly and update with your team.&lt;/p&gt;
+&lt;p&gt;Per-user installation is generally preferred — it lets users self-update and reduces IT overhead.&lt;/p&gt;</description></item><item><title>Check &amp; Update Your Version</title><link>https://officeconnectpro.com/wiki/check-version/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/check-version/</guid><description>&lt;p&gt;Keeping OfficeConnect up to date is important — &lt;strong&gt;a workbook saved with a newer build can&amp;rsquo;t be opened or
+changed by people on an older build&lt;/strong&gt;. Check your version regularly and update as a team.&lt;/p&gt;
+&lt;div class="oc-callout oc-callout--new" role="note" data-release="2026R2"&gt;
+ &lt;div class="oc-callout__icon" aria-hidden="true"&gt;
+ &lt;i class="fas fa-sparkles"&gt;&lt;/i&gt;
+ &lt;/div&gt;
+ &lt;div class="oc-callout__body"&gt;
+ &lt;strong class="oc-callout__label"&gt;New in 2026R2&lt;/strong&gt;
+ Current build: &lt;strong&gt;2026.209.1020.5640&lt;/strong&gt;, released &lt;strong&gt;September 18, 2026&lt;/strong&gt;. Workday also ships mid-cycle
+service releases, so check the version page rather than assuming two updates a year.
+ &lt;/div&gt;
+&lt;/div&gt;
+
 &lt;h2 id="check-your-current-version"&gt;Check your current version&lt;/h2&gt;
 &lt;div class="step-block"&gt;
  &lt;div class="step-number"&gt;1&lt;/div&gt;
@@ -138,9 +145,14 @@
  &lt;div class="step-number"&gt;3&lt;/div&gt;
  &lt;div class="step-content"&gt;
  &lt;strong&gt;Click About&lt;/strong&gt;
- The About dialog shows your current version number (e.g., &lt;code&gt;2026.104.3019.3004&lt;/code&gt;).
+ The About dialog shows your current version number (e.g., &lt;code&gt;2026.209.1020.5640&lt;/code&gt;).
  &lt;/div&gt;
 &lt;/div&gt;
 
 &lt;h2 id="understand-the-version-number"&gt;Understand the version number&lt;/h2&gt;
-&lt;p&gt;OfficeConnect version numbers follow the pattern &lt;code&gt;YYYY.release.weekday.build&lt;/code&gt;, where &lt;code&gt;weekday&lt;/code&gt; encodes the week and day of the build.&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;OfficeConnect version numbers look like &lt;code&gt;2026.209.1020.5640&lt;/code&gt;:&lt;/p&gt;</description></item><item><title>OfficeConnect Cross-Platform (Mac, Windows, Excel Online)</title><link>https://officeconnectpro.com/wiki/officeconnect-cross-platform/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/officeconnect-cross-platform/</guid><description>&lt;p&gt;OfficeConnect Cross-Platform is a Microsoft 365 Excel add-in. It connects to Workday Adaptive Planning
+and builds reports on &lt;strong&gt;Mac, Windows, and Excel Online&lt;/strong&gt; through one interface — the first time
+OfficeConnect has been available outside Windows.&lt;/p&gt;
+&lt;p&gt;It shares the workbook format with the Windows add-in: a workbook built in one can be opened,
+changed, and refreshed in the other. Different people in the same organization can be on different
+add-ins and still collaborate on the same files.&lt;/p&gt;</description></item></channel></rss>

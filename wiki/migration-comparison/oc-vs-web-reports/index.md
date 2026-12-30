@@ -4,7 +4,7 @@ url: "https://officeconnectpro.com/wiki/migration-comparison/oc-vs-web-reports/"
 description: "When to use Workday OfficeConnect vs Workday Adaptive Planning's built-in web reports — a scoring framework with concrete recommendations.\n"
 tags: ["comparison","adaptive-planning","reporting","fpna","system-admin"]
 date: "0001-01-01"
-lastmod: "2026-05-19"
+lastmod: "2026-12-29"
 ---
 
 
@@ -65,11 +65,11 @@ Don't force a single tool. Build the canonical surface where the audience alread
 
 ## What changes the calculus
 
-A few new product realities since the OfficeConnect 2025R1 / 2026R1 cycle:
+A few product realities that shift the scoring:
 
 - **Write-back from Excel** (2025R1) closes a long-standing gap — OfficeConnect is no longer read-only.
-- **Personal what-if scenarios** (2026R1) make OfficeConnect a better solo modeling environment.
-- **View By** (2026R1) closes much of the ad-hoc-exploration gap that previously sent users to the web tool.
+- **Personal scenarios** (Adaptive Planning 2024R1) give individuals a private branch to model changes in, so solo what-if work doesn't need a shared scratch version.
+- **View By** (OfficeConnect for Financial Management, 2024R1) closes much of the ad-hoc-exploration gap that previously sent users to the web tool.
 
 These all tilt the scoring slightly toward OfficeConnect for FP&A teams.
 
@@ -81,5 +81,5 @@ Use the scoring framework on your next report request. Most of the time the answ
 
 - [Financials vs. Adaptive Planning Data Sources](/wiki/migration-comparison/financials-vs-adaptive-planning/) — the other major "which data source?" decision.
 - [Write-Back Complete Guide](/wiki/data-entry-writeback/writeback-complete-guide/) — the 2025R1 feature that changed the calculus.
-- [What's New in 2026R1](/reference/whats-new/2026r1/) — the features that further tilt toward OfficeConnect.
+- [What's New in 2026R2](/reference/whats-new/2026r2/) — the cross-platform release and what it means for where you run reports.
 

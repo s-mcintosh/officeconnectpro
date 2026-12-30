@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Mac on OfficeConnectPro</title><link>https://officeconnectpro.com/tags/mac/</link><description>Recent content in Mac on OfficeConnectPro</description><generator>Hugo</generator><language>en</language><atom:link href="https://officeconnectpro.com/tags/mac/index.xml" rel="self" type="application/rss+xml"/><item><title>OfficeConnect on Mac</title><link>https://officeconnectpro.com/reference/troubleshoot/officeconnect-on-mac/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/reference/troubleshoot/officeconnect-on-mac/</guid><description>&lt;p&gt;On a Mac you don&amp;rsquo;t install the Workday desktop add-in — Workday doesn&amp;rsquo;t ship it for macOS. You use
+&lt;strong&gt;OfficeConnect Cross-Platform&lt;/strong&gt;, a Microsoft 365 Excel add-in that runs on Mac, Windows, and Excel
+Online and reads the same workbooks as the Windows add-in.&lt;/p&gt;
+&lt;p&gt;That&amp;rsquo;s the important correction to the older advice on this page: OfficeConnect on a Mac is a
+JavaScript add-in, not a port of the COM/VSTO add-in, and a handful of Windows capabilities don&amp;rsquo;t exist
+in it.&lt;/p&gt;</description></item></channel></rss>

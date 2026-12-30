@@ -4,7 +4,7 @@ url: "https://officeconnectpro.com/wiki/data-entry-writeback/writeback-permissio
 description: "Design Adaptive Planning permissions so Workday OfficeConnect write-back is safe by default — least-privilege roles, version-state gates, and Level-scoped assignments.\n"
 tags: ["write-back","data-entry","security","system-admin","how-to"]
 date: "0001-01-01"
-lastmod: "2026-05-19"
+lastmod: "2026-12-29"
 ---
 
 
@@ -49,12 +49,12 @@ Adaptive's submit/approve workflow gives you a review gate. Planners submit thro
 For SOX-relevant planning data, document the write-back permission model as IT general controls: "Only authorized planners can modify planning data; modifications are restricted by version state and Level scope; an immutable Approved version exists as baseline; all submissions are logged." See [Auditing Write-Back Submissions](/wiki/data-entry-writeback/writeback-audit-trail/).
 {{< /admin-note >}}
 
-## The role of Personal what-if scenarios (2026R1)
+## The role of Personal scenarios
 
-Personal what-if scenarios, introduced in 2026R1, give individual users a private space to model changes without touching a shared version. For one-off exploration, this is safer than granting Input on a shared scratch version. Rule of thumb: shared collaborative plan → versioned Input with the patterns above; individual exploration → Personal what-if scenario; reference data → no Input granted, ever. See [Personal what-if scenarios (2026R1)](/reference/whats-new/2026r1-personal-scenarios/) for the feature mechanics.
+Personal scenarios, introduced in Adaptive Planning 2024R1, give individual users a private space to model changes without touching a shared version. For one-off exploration, this is safer than granting Input on a shared scratch version. Rule of thumb: shared collaborative plan → versioned Input with the patterns above; individual exploration → Personal scenario; reference data → no Input granted, ever. See [Personal Scenarios](/reference/whats-new/personal-scenarios/) for the feature mechanics.
 
 {{< tip >}}
-For new planners, default them to Personal what-if scenarios for their first cycle. Promote them to Input on the shared draft only after they've shown they understand the data model.
+For new planners, default them to Personal scenarios for their first cycle. Promote them to Input on the shared draft only after they've shown they understand the data model.
 {{< /tip >}}
 
 ## Result

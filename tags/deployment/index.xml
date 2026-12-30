@@ -9,37 +9,32 @@ was closed: An unexpected error occurred on a send.
 &lt;/code&gt;&lt;/pre&gt;&lt;h2 id="common-causes-and-fixes"&gt;Common causes and fixes&lt;/h2&gt;
 &lt;h3 id="cause-1-network-or-proxy-blocking-the-update"&gt;Cause 1: Network or proxy blocking the update&lt;/h3&gt;
 &lt;p&gt;Your corporate network or proxy may be blocking the update download.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Fix:&lt;/strong&gt; Work with your IT team to allowlist the Workday update servers. Alternatively, download the latest installer manually from &lt;strong&gt;Product Downloads&lt;/strong&gt; in Workday and install it directly — bypassing the auto-update.&lt;/p&gt;</description></item><item><title>System Requirements</title><link>https://officeconnectpro.com/wiki/system-requirements/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/system-requirements/</guid><description>&lt;p&gt;Verify your machine meets these requirements before installing OfficeConnect.&lt;/p&gt;
-&lt;h2 id="required-software"&gt;Required software&lt;/h2&gt;
-&lt;p&gt;All of the following must be installed before running the OfficeConnect installer:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Fix:&lt;/strong&gt; Work with your IT team to allowlist the Workday update servers. Alternatively, download the latest installer manually from &lt;strong&gt;Product Downloads&lt;/strong&gt; in Workday and install it directly — bypassing the auto-update.&lt;/p&gt;</description></item><item><title>System Requirements</title><link>https://officeconnectpro.com/wiki/system-requirements/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/system-requirements/</guid><description>&lt;p&gt;There are two OfficeConnect add-ins now, and they have different requirements. Pick the one that
+matches the platform you&amp;rsquo;re installing on.&lt;/p&gt;
 &lt;table&gt;
  &lt;thead&gt;
  &lt;tr&gt;
- &lt;th&gt;Software&lt;/th&gt;
- &lt;th&gt;Notes&lt;/th&gt;
+ &lt;th&gt;You&amp;rsquo;re installing on…&lt;/th&gt;
+ &lt;th&gt;Add-in&lt;/th&gt;
+ &lt;th&gt;Requirement summary&lt;/th&gt;
  &lt;/tr&gt;
  &lt;/thead&gt;
  &lt;tbody&gt;
  &lt;tr&gt;
- &lt;td&gt;&lt;strong&gt;WebView2 Runtime&lt;/strong&gt;&lt;/td&gt;
- &lt;td&gt;Required for the OfficeConnect sign-in UI&lt;/td&gt;
+ &lt;td&gt;Excel on Windows&lt;/td&gt;
+ &lt;td&gt;&lt;strong&gt;OfficeConnect&lt;/strong&gt; (desktop installer)&lt;/td&gt;
+ &lt;td&gt;Windows 11+, Office 2021/2024/365 MEC, 8 GB RAM&lt;/td&gt;
  &lt;/tr&gt;
  &lt;tr&gt;
- &lt;td&gt;&lt;strong&gt;Microsoft .NET Framework 4.8&lt;/strong&gt;&lt;/td&gt;
- &lt;td&gt;&lt;a href="https://dotnet.microsoft.com/download/dotnet-framework/net48"&gt;Download from Microsoft&lt;/a&gt;&lt;/td&gt;
- &lt;/tr&gt;
- &lt;tr&gt;
- &lt;td&gt;&lt;strong&gt;VSTO 2010&lt;/strong&gt;&lt;/td&gt;
- &lt;td&gt;Visual Studio Tools for Office runtime&lt;/td&gt;
- &lt;/tr&gt;
- &lt;tr&gt;
- &lt;td&gt;&lt;strong&gt;Workday Event Log Components&lt;/strong&gt;&lt;/td&gt;
- &lt;td&gt;Installed by the OfficeConnect setup wizard if you have admin rights&lt;/td&gt;
+ &lt;td&gt;Excel on Mac, or Excel Online&lt;/td&gt;
+ &lt;td&gt;&lt;strong&gt;OfficeConnect Cross-Platform&lt;/strong&gt; (Microsoft 365 add-in)&lt;/td&gt;
+ &lt;td&gt;Microsoft 365 Excel, nothing to install separately&lt;/td&gt;
  &lt;/tr&gt;
  &lt;/tbody&gt;
 &lt;/table&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;strong&gt;Tip:&lt;/strong&gt; If you have administrator rights on your machine, the per-user installer handles prerequisites automatically. If you don&amp;rsquo;t, ask your IT team to install these before you run OfficeConnect setup.&lt;/p&gt;</description></item><item><title>Task Pane Not Displaying Correctly</title><link>https://officeconnectpro.com/reference/troubleshoot/task-pane-not-displaying/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/reference/troubleshoot/task-pane-not-displaying/</guid><description>&lt;h2 id="symptom-reporting-pane-is-invisible-or-blank"&gt;Symptom: Reporting pane is invisible or blank&lt;/h2&gt;
+&lt;h2 id="windows-desktop-add-in"&gt;Windows desktop add-in&lt;/h2&gt;
+&lt;h3 id="required-software"&gt;Required software&lt;/h3&gt;
+&lt;p&gt;All of the following must be present before running the OfficeConnect installer:&lt;/p&gt;</description></item><item><title>Task Pane Not Displaying Correctly</title><link>https://officeconnectpro.com/reference/troubleshoot/task-pane-not-displaying/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/reference/troubleshoot/task-pane-not-displaying/</guid><description>&lt;h2 id="symptom-reporting-pane-is-invisible-or-blank"&gt;Symptom: Reporting pane is invisible or blank&lt;/h2&gt;
 &lt;p&gt;If the OfficeConnect Reporting pane disappears or shows as blank, it&amp;rsquo;s usually a display rendering issue in Excel.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Fix:&lt;/strong&gt;&lt;/p&gt;
 &lt;div class="step-block"&gt;
@@ -86,7 +81,53 @@ was closed: An unexpected error occurred on a send.
  &lt;div class="step-number"&gt;2&lt;/div&gt;
  &lt;div class="step-content"&gt;
  &lt;strong&gt;Run the installer&lt;/strong&gt;
- &lt;p&gt;Double-click &lt;code&gt;OfficeConnectSetup.exe&lt;/code&gt;. If you have administrator rights on your machine, Windows will prompt you to allow the installation to run elevated — click &lt;strong&gt;Yes&lt;/strong&gt;.&lt;/p&gt;</description></item><item><title>Install as an IT Admin</title><link>https://officeconnectpro.com/wiki/install-admin/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/install-admin/</guid><description>&lt;div class="oc-callout oc-callout--admin admin-note" role="note"&gt;
+ &lt;p&gt;Double-click &lt;code&gt;OfficeConnectSetup.exe&lt;/code&gt;. If you have administrator rights on your machine, Windows will prompt you to allow the installation to run elevated — click &lt;strong&gt;Yes&lt;/strong&gt;.&lt;/p&gt;</description></item><item><title>What's New in Workday OfficeConnect 2026R2</title><link>https://officeconnectpro.com/reference/whats-new/2026r2/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/reference/whats-new/2026r2/</guid><description>&lt;div class="oc-callout oc-callout--new" role="note" data-release="2026R2"&gt;
+ &lt;div class="oc-callout__icon" aria-hidden="true"&gt;
+ &lt;i class="fas fa-sparkles"&gt;&lt;/i&gt;
+ &lt;/div&gt;
+ &lt;div class="oc-callout__body"&gt;
+ &lt;strong class="oc-callout__label"&gt;New in 2026R2&lt;/strong&gt;
+ &lt;strong&gt;Client build 2026.209.1020.5640&lt;/strong&gt;, released &lt;strong&gt;September 18, 2026&lt;/strong&gt;. The headline change is
+&lt;strong&gt;OfficeConnect Cross-Platform&lt;/strong&gt; — one Excel add-in that runs on Mac, Windows, and Excel Online.
+ &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;p&gt;This is the first release where OfficeConnect is genuinely platform-agnostic. Everything before 2026R2
+was a Windows-only COM/VSTO add-in with no supported Mac or browser story.&lt;/p&gt;
+&lt;h2 id="at-a-glance"&gt;At a glance&lt;/h2&gt;
+&lt;table&gt;
+ &lt;thead&gt;
+ &lt;tr&gt;
+ &lt;th&gt;Change&lt;/th&gt;
+ &lt;th&gt;Audience&lt;/th&gt;
+ &lt;th&gt;Action&lt;/th&gt;
+ &lt;/tr&gt;
+ &lt;/thead&gt;
+ &lt;tbody&gt;
+ &lt;tr&gt;
+ &lt;td&gt;&lt;strong&gt;OfficeConnect Cross-Platform&lt;/strong&gt; — Mac, Windows, Excel Online&lt;/td&gt;
+ &lt;td&gt;Everyone&lt;/td&gt;
+ &lt;td&gt;Read &lt;a href="https://officeconnectpro.com/wiki/officeconnect-cross-platform/"&gt;OfficeConnect Cross-Platform&lt;/a&gt;&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td&gt;Windows add-in now requires &lt;strong&gt;Windows 11 or later&lt;/strong&gt;&lt;/td&gt;
+ &lt;td&gt;IT admins&lt;/td&gt;
+ &lt;td&gt;Re-check OS baseline before the next deployment wave&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td&gt;Reports are interchangeable between the two add-ins&lt;/td&gt;
+ &lt;td&gt;FP&amp;amp;A + IT&lt;/td&gt;
+ &lt;td&gt;No migration needed — &lt;a href="https://doc.workday.com/adaptive-planning/en-us/workday-adaptive-planning-documentation/officeconnect-reports/officeconnect-cross-platform/open-officeconnect-for-windows-reports-in-officeco.html"&gt;open reports in either add-in&lt;/a&gt;&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;tr&gt;
+ &lt;td&gt;Grace period wording published in days, not weeks&lt;/td&gt;
+ &lt;td&gt;IT admins&lt;/td&gt;
+ &lt;td&gt;See &lt;a href="https://officeconnectpro.com/reference/version-compatibility/"&gt;Version Compatibility&lt;/a&gt;&lt;/td&gt;
+ &lt;/tr&gt;
+ &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2 id="the-headline-change-one-add-in-three-platforms"&gt;The headline change: one add-in, three platforms&lt;/h2&gt;
+&lt;p&gt;Workday now ships &lt;strong&gt;two&lt;/strong&gt; add-ins, and they share workbook formats:&lt;/p&gt;</description></item><item><title>Install as an IT Admin</title><link>https://officeconnectpro.com/wiki/install-admin/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/install-admin/</guid><description>&lt;div class="oc-callout oc-callout--admin admin-note" role="note"&gt;
  &lt;div class="oc-callout__icon" aria-hidden="true"&gt;
  &lt;i class="fas fa-wrench"&gt;&lt;/i&gt;
  &lt;/div&gt;
@@ -115,7 +156,12 @@ was closed: An unexpected error occurred on a send.
  &lt;/tr&gt;
  &lt;/tbody&gt;
 &lt;/table&gt;
-&lt;p&gt;Per-user installation is generally preferred — it lets users self-update and reduces IT overhead.&lt;/p&gt;</description></item><item><title>Deploy</title><link>https://officeconnectpro.com/wiki/admin/deploy/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/admin/deploy/</guid><description>&lt;p&gt;Deployment guides for getting Workday OfficeConnect into the hands of your finance team, from a handful of users to an enterprise rollout.&lt;/p&gt;
+&lt;p&gt;Per-user installation is generally preferred — it lets users self-update and reduces IT overhead.&lt;/p&gt;</description></item><item><title>OfficeConnect Cross-Platform (Mac, Windows, Excel Online)</title><link>https://officeconnectpro.com/wiki/officeconnect-cross-platform/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/officeconnect-cross-platform/</guid><description>&lt;p&gt;OfficeConnect Cross-Platform is a Microsoft 365 Excel add-in. It connects to Workday Adaptive Planning
+and builds reports on &lt;strong&gt;Mac, Windows, and Excel Online&lt;/strong&gt; through one interface — the first time
+OfficeConnect has been available outside Windows.&lt;/p&gt;
+&lt;p&gt;It shares the workbook format with the Windows add-in: a workbook built in one can be opened,
+changed, and refreshed in the other. Different people in the same organization can be on different
+add-ins and still collaborate on the same files.&lt;/p&gt;</description></item><item><title>Deploy</title><link>https://officeconnectpro.com/wiki/admin/deploy/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://officeconnectpro.com/wiki/admin/deploy/</guid><description>&lt;p&gt;Deployment guides for getting Workday OfficeConnect into the hands of your finance team, from a handful of users to an enterprise rollout.&lt;/p&gt;
 &lt;h2 id="articles-in-this-section"&gt;Articles in this section&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://officeconnectpro.com/wiki/admin/deploy/deploy-tenants-registry/"&gt;Deploy via Registry&lt;/a&gt; — Push Workday OfficeConnect tenant configuration to user machines using the Windows registry&lt;/li&gt;
