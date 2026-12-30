@@ -113,7 +113,7 @@ Write-back grants users the ability to change planning data directly from Excel.
 
 - **Production budget/forecast versions:** restricted to designated planners per Level, with review/approval workflow in Adaptive Planning
 - **Working drafts:** broader Input access, snapshot to a locked version when finalized
-- **What-if scenarios:** in 2026R1+, use [Personal what-if scenarios](/reference/whats-new/2026r1-personal-scenarios/) instead of granting Input to a shared version
+- **What-if scenarios:** use [Personal Scenarios](/reference/whats-new/personal-scenarios/) instead of granting Input to a shared version
 - **Audit trail:** every submit is logged in Adaptive Planning with timestamp + user. Review periodically.
 
 ## Result
@@ -123,5 +123,5 @@ Your team can plan and re-plan in Excel without leaving the tool they live in. W
 ## Next steps
 
 - [Enter Budget Data](/wiki/data-entry-writeback/enter-budget-data/) — full step-by-step tutorial.
-- [Personal what-if scenarios (2026R1)](/reference/whats-new/2026r1-personal-scenarios/) — the safer alternative for one-off branches.
+- [Personal Scenarios](/reference/whats-new/personal-scenarios/) — the safer alternative for one-off branches.
 - [Lock and Protect Reports](/wiki/build-reports/lock-protect-reports/) — protect the workbook before distributing.

@@ -103,7 +103,7 @@ full limitation list.
 | Mid-cycle service releases | 2026 (May build) | Client updates are no longer tied to R1/R2 only |
 | Write Back to Adaptive Planning | 2025R1 | Windows add-in; tenant model must accept input at valid leaf intersections; requires Input permission |
 | Reference ID label type (OCFM) | 2025R2 | Delivered then reverted to Internal in 2026R1 — don't build reports on it |
-| View By / view cell data in a new worksheet | See note | Long-standing in OfficeConnect for Financial Management; see the [View By article](/reference/whats-new/2026r1-view-by/) for the current behavior |
+| View By (view cell data in new worksheet) | 2024R1 | OfficeConnect for Financial Management; the source cell stays intact and its remaining elements become filters on the new report — see [View By](/reference/whats-new/view-by/) |
 | OfficeConnect for Word | Long-standing | Windows only |
 | OfficeConnect for PowerPoint | Long-standing | Windows only |
 | Cell Explorer / Show Details | Long-standing | Behavior changes most releases — check release notes |

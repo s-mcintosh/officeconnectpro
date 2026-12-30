@@ -25,9 +25,9 @@ plain-language summary, what changed, and links to deep-dive articles on new fea
 ## Articles in this section
 
 - [2026R2 Overview](/reference/whats-new/2026r2/) — Build 2026.209.1020.5640 (September 18, 2026) is the cross-platform release: OfficeConnect now runs on Mac, Windows, and Excel Online through one Microsoft 365 add-in, Windows requirements move to Windows 11, and the published upgrade windows are restated in days
-- [2026R1 Overview](/reference/whats-new/2026r1/) — Workday OfficeConnect 2026R1 (released March 14, 2026) covers the March 2026 build and its mid-cycle update
-- [View By — Open Cell Data in a New Sheet](/reference/whats-new/2026r1-view-by/) — Opens the data behind any OfficeConnect cell in a separate worksheet so you can slice and filter without breaking your main report
-- [Personal Scenarios](/reference/whats-new/2026r1-personal-scenarios/) — End users create what-if scenarios without involving an Adaptive Planning admin — scoped to the individual, branched from a parent version, invisible to others
+- [2026R1 Overview](/reference/whats-new/2026r1/) — Builds 2026.103.0323.4653 (March 14, 2026) and 2026.104.3019.3004 (May 9, 2026, mid-cycle) — the release where Adaptive Planning's release notes stopped covering OfficeConnect
+- [View By](/reference/whats-new/view-by/) — Opens the data behind a selected report cell as a new report in a separate worksheet, with the cell's remaining elements applied as filters (OfficeConnect for Financial Management, since 2024R1)
+- [Personal Scenarios](/reference/whats-new/personal-scenarios/) — Branch an accessible plan version into a private scenario, compare it to its base, and merge changes back (Adaptive Planning, since 2024R1)
 
 ## Where to watch for new releases
 
